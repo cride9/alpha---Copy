@@ -5,11 +5,11 @@
 | Adat | Érték |
 |---|---|
 | Dokumentumazonosító | ALPHA-TETRIS-VR-001 |
-| Verzió | 1.1 |
+| Verzió | 1.3 |
 | Dátum | 2026.12.04. |
 | Tantárgy és félév | Szoftvertesztelés gyakorlat, IN1091LA8, 2026/2027. I. félév |
 | Csapat | ALPHA |
-| Dokumentumfeladat és becslés | Tesztterv szerinti keret: 18 személyóra. **KITÖLTENDŐ: végső riport GitLab-issue linkje, estimate és `estimate:18h` címke** |
+| Dokumentumfeladat és becslés | [#11 – Végső riport](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/11), becslés 18 személyóra, `estimate:18h` címke |
 | Verziókövetés | [fájltörténet](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/commits/feature/koztesriport/docs/Compose_Tetris_Vegso_Riport.md) |
 
 ### 1.1. Csapattagok
@@ -29,6 +29,8 @@
 |---|---|---|
 | 1.0 | 2026.12.04. | Végső riport: 50 végrehajtott funkcionális eset, hibapróbák, 11 súlyos szabálysértés, hibajegyzék. |
 | 1.1 | 2026.12.04. | Független MI-ellenőrzés utáni javítások; 8 eset szigorított újrafuttatása. |
+| 1.2 | 2026.12.04. | GitLab-issue-k és M3 mérföldkő beillesztése, projektmenedzsment-adatok. |
+| 1.3 | 2026.12.04. | Munkamegosztás pontosítása, tényleges ráfordítás utólagos becslése. |
 
 ## 2. Vezetői összefoglaló
 
@@ -70,8 +72,8 @@ Működési hibák és kódminőségi problémák feltárása, különösen mozg
 | Legalább 50 funkcionális eset PASS/FAIL értékeléssel | Teljesült (50, automatizált) |
 | Másodlagos környezet alappróbái | **Nem teljesült:** BUG-01 miatt 1 FAIL, 10 BLOCKED |
 | Eszközriportok a repóban | Teljesült |
-| Csapattársi felülvizsgálat | **KITÖLTENDŐ** (#9) |
-| Hibák GitLab-bejelentése | Hibajegyzék kész; **KITÖLTENDŐ: issue-k felvétele** |
+| Csapattársi felülvizsgálat | Nem rögzített ([#9](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/9) lezárva, az M3 anyagokra külön review nincs) |
+| Hibák GitLab-bejelentése | Teljesült: [#12–#22](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues?label_name%5B%5D=bug) |
 
 ### 3.4. Tesztkörnyezet
 
@@ -86,7 +88,7 @@ Windows 11, JDK Temurin 17.0.20.1, Gradle 7.3-rc-1, AGP/Lint 7.1.2, Detekt CLI 1
 | Statikus riport | Eszköztalálatok, 11 súlyos szabálysértés | [Statikus elemzés](Compose_Tetris_Statikus_Elemzes.md), [nyers kimenetek](../reports/static/) | [#4](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/4) |
 | Funkcionális specifikáció | 50 eset | [Specifikáció](Compose_Tetris_Funkcionalis_Tesztek.md) | [#5](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/5) |
 | Végrehajtási jegyzőkönyv | Eredmények, bizonyítékok | [Jegyzőkönyv](Compose_Tetris_Funkcionalis_Jegyzokonyv.md), [bizonyítékok](../reports/functional/) | [#6](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/6) |
-| Hibajegyzék | 11 hiba reprodukcióval | [Hibajegyek](Compose_Tetris_Hibajegyek.md) | **KITÖLTENDŐ** |
+| Hibajegyzék | 11 hiba reprodukcióval | [Hibajegyek](Compose_Tetris_Hibajegyek.md) | [#12–#22](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues?label_name%5B%5D=bug) |
 | Automatizált tesztek | JUnit és funkcionális futtató | [JUnit-riport](Compose_Tetris_Egysegtesztek.md), [87 eredmény](../reports/unit/test-cases.md), [funkcionális tesztforrás](../reports/functional/source/FunctionalTest.kt), [JUnit-források](../reports/unit/source/) | [#7](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/7) |
 | Köztes riport | M2 állapot, lefedettség | [Köztes riport](Compose_Tetris_Koztes_Riport.md) | [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8) |
 | Dokumentumellenőrzés | Következetesség | [Review-jegyzőkönyv](Compose_Tetris_Dokumentumfelulvizsgalat.md) | [#9](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/9) |
@@ -109,21 +111,35 @@ Windows 11, JDK Temurin 17.0.20.1, Gradle 7.3-rc-1, AGP/Lint 7.1.2, Detekt CLI 1
 
 ## 6. Ráfordított idő és erőforrások
 
-| Feladat | Tervezett (tesztterv) | Tényleges (személyóra) |
-|---|---:|---|
-| Tesztterv és felülvizsgálat | 18 | **KITÖLTENDŐ** |
-| Környezet előkészítése | 12 | **KITÖLTENDŐ** |
-| Statikus elemzés | 72 | **KITÖLTENDŐ** |
-| Funkcionális tervezés | 36 | **KITÖLTENDŐ** |
-| Funkcionális végrehajtás, hibajegyek | 14 | **KITÖLTENDŐ** |
-| Visszaellenőrzés, regresszió | 20 | **KITÖLTENDŐ** |
-| Köztes riport | 36 | **KITÖLTENDŐ** |
-| Végső riport | 18 | **KITÖLTENDŐ** |
-| Kiegészítő JUnit | 12 | **KITÖLTENDŐ** |
-| Dokumentumfelülvizsgálat | 4 | **KITÖLTENDŐ** |
-| **Összesen** | **242** | **KITÖLTENDŐ** |
+| Feladat | Tervezett (tesztterv, személyóra) |
+|---|---:|
+| Tesztterv és felülvizsgálat | 18 |
+| Környezet előkészítése | 12 |
+| Statikus elemzés | 72 |
+| Funkcionális tervezés | 36 |
+| Funkcionális végrehajtás, hibajegyek | 14 |
+| Visszaellenőrzés, regresszió | 20 |
+| Köztes riport | 36 |
+| Végső riport | 18 |
+| Kiegészítő JUnit | 12 |
+| Dokumentumfelülvizsgálat | 4 |
+| **Összesen** | **242** |
 
-A GitLabban 2026.11.01-ig igazoltan rögzített idő: **17 óra 12 perc** a [!2 merge requestnél](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/2#note_337617). Ez nem a teljes projektidő. Gépi futásidő nem személyóra.
+### Tényleges ráfordítás
+
+Utólagos becslés a csapattagok közlése alapján (2026.12.04.); nem folyamatosan vezetett időnyilvántartás.
+
+| Csapattag | Személyóra |
+|---|---:|
+| Acsai Gergő | 7 |
+| Bartl Bálint | 5 |
+| Juhász Ferenc Márk | 8 |
+| Kamarás Levente | 8 |
+| Komáromi Norbert László | 6 |
+| Szabó Larion | 6 |
+| **Összesen** | **40** |
+
+A GitLabban a [!2 merge requestnél](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/2) külön 17 óra 12 perc van rögzítve (köztes szakasz); ezt nem adtuk hozzá a fenti összeghez, mert az átfedés nem ismert. Feladatonkénti bontás nincs. A tervezett 242 személyórához képesti eltéréshez hozzájárult az MI-segédlet (11. fejezet). Gépi futásidő nem személyóra.
 
 **Egyéb erőforrások:** Windows fejlesztői gép hardveres virtualizációval, Android SDK és emulátor, JDK, Gradle, Detekt, GitHub, egyetemi GitLab, MI-segédletek (ChatGPT, Claude Code). Külön pénzügyi költség nincs dokumentálva.
 
@@ -180,30 +196,31 @@ Minden eset elvárt és tényleges eredménye, időpontja és bizonyítéka a [j
 
 ### 9.1. Issue-k, mérföldkövek, merge requestek
 
-| Issue | Feladat | Eredménytermék | Tesztterv szerinti keret | Felelős, állapot, elköltött idő |
-|---|---|---|---:|---|
-| [#1](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1) | Tesztterv | [dokumentum](Compose_Tetris_Tesztterv.md) | 18 h | **KITÖLTENDŐ (GitLabból)** |
-| [#3](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/3) | Környezet és APK | [dokumentum](Compose_Tetris_Kornyezet.md) | 12 h | **KITÖLTENDŐ (GitLabból)** |
-| [#4](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/4) | Statikus elemzés | [dokumentum](Compose_Tetris_Statikus_Elemzes.md) | 72 h | **KITÖLTENDŐ (GitLabból)** |
-| [#5](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/5) | Funkcionális tervezés | [dokumentum](Compose_Tetris_Funkcionalis_Tesztek.md) | 36 h | **KITÖLTENDŐ (GitLabból)** |
-| [#6](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/6) | Funkcionális végrehajtás | [dokumentum](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) | 14 h | **KITÖLTENDŐ (GitLabból)** |
-| [#7](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/7) | Kiegészítő JUnit | [dokumentum](Compose_Tetris_Egysegtesztek.md) | 12 h | **KITÖLTENDŐ (GitLabból)** |
-| [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8) | Köztes riport | [dokumentum](Compose_Tetris_Koztes_Riport.md) | 36 h | **KITÖLTENDŐ (GitLabból)** |
-| [#9](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/9) | Dokumentumreview | [dokumentum](Compose_Tetris_Dokumentumfelulvizsgalat.md) | 4 h | **KITÖLTENDŐ (GitLabból)** |
-| **KITÖLTENDŐ** | Végső riport | ez a dokumentum | 18 h | **KITÖLTENDŐ** |
-| **KITÖLTENDŐ** | Hibajegyek (BUG-01…11) | [hibajegyzék](Compose_Tetris_Hibajegyek.md) | – | **KITÖLTENDŐ** |
+Állapot 2026.12.04-én.
 
-[M2 mérföldkő](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/milestones/2) · [!1](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/1) · [!2 (M2, beolvasztva 2026.11.01.)](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/2) · **KITÖLTENDŐ:** M3 mérföldkő és merge request.
+| Issue | Feladat | Eredménytermék | Tervkeret | GitLab-becslés | Felelős | Állapot |
+|---|---|---|---:|---:|---|---|
+| [#1](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1) | Tesztterv | [dokumentum](Compose_Tetris_Tesztterv.md) | 18 h | 18 h | `@h265679` | lezárt |
+| [#3](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/3) | Környezet és APK | [dokumentum](Compose_Tetris_Kornyezet.md) | 12 h | – | `@h449633` | nyitott |
+| [#4](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/4) | Statikus elemzés | [dokumentum](Compose_Tetris_Statikus_Elemzes.md) | 72 h | – | `@h446322` | nyitott |
+| [#5](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/5) | Funkcionális tervezés | [dokumentum](Compose_Tetris_Funkcionalis_Tesztek.md) | 36 h | – | `@h469636` | nyitott |
+| [#6](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/6) | Funkcionális végrehajtás | [dokumentum](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) | 14 h | 14 h | `@h470575` | nyitott |
+| [#7](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/7) | Kiegészítő JUnit | [dokumentum](Compose_Tetris_Egysegtesztek.md) | 12 h | – | `@h449633` | nyitott |
+| [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8) | Köztes riport | [dokumentum](Compose_Tetris_Koztes_Riport.md) | 36 h | 36 h | `@h377633` | lezárt |
+| [#9](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/9) | Dokumentumreview | [dokumentum](Compose_Tetris_Dokumentumfelulvizsgalat.md) | 4 h | – | `@h265679` | lezárt |
+| [#11](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/11) | Végső riport | [dokumentum](Compose_Tetris_Vegso_Riport.md) | 18 h | 18 h | `@h449633` | nyitott |
+| [#10](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/10) | Eszközlista kitöltése | [eszközlista](../reports/environment/devices.txt) | – | – | `@h470575` | nyitott |
+| [#12–#22](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues?label_name%5B%5D=bug) | Hibajegyek BUG-01…11 | [hibajegyzék](Compose_Tetris_Hibajegyek.md) | – | – | nincs kijelölve | nyitott |
+
+[M2 mérföldkő](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/milestones/2) · [M3 mérföldkő](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/milestones/3) · [!1](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/1) · [!2 (M2, beolvasztva 2026.11.01.)](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/2)
 
 ### 9.2. Verziókövetési hozzájárulás
 
-A GitLab-repó commitjainak szerzők szerinti száma 2026.11.01-ig (minden ág, merge commitokkal, összesen 26): Szabó Larion 8 (két névírással), cride 8 (**KITÖLTENDŐ: melyik csapattag**), Acsai Gergő 3 (egy `unknown` néven, azonos e-mail-címmel), Juhász Ferenc Márk 2, Komáromi Norbert 2, Kamarás Levente 1, Bartl Bálint 1, kezdő commit 1. A commitszám nem munkaidő és nem a hozzájárulás mértéke.
+A GitLab-repó commitjainak szerzők szerinti száma 2026.11.01-ig (minden ág, merge commitokkal, összesen 26): Szabó Larion 8 (két névírással), cride 8 (csapattaghoz nem rendelt szerzőnév), Acsai Gergő 3 (egy `unknown` néven, azonos e-mail-címmel), Juhász Ferenc Márk 2, Komáromi Norbert 2, Kamarás Levente 1, Bartl Bálint 1, kezdő commit 1. A commitszám nem munkaidő és nem a hozzájárulás mértéke.
 
 ### 9.3. Megbeszélések és emlékeztetők
 
-A tesztterv heti egy 20–30 perces megbeszélést és emlékeztetőt irányzott elő.
-
-**KITÖLTENDŐ:** a ténylegesen megtartott megbeszélések emlékeztetőinek linkjei (dátum, résztvevők, döntések, feladatok). Ha nem készültek, ezt eltérésként kell itt rögzíteni.
+A tesztterv heti egy 20–30 perces megbeszélést és emlékeztetőt irányzott elő. A repóban és a GitLabon **nincs megbeszélés-emlékeztető** (eltérés a teszttervtől).
 
 ## 10. Eltérések a teszttervtől
 
@@ -219,10 +236,16 @@ A tesztterv heti egy 20–30 perces megbeszélést és emlékeztetőt irányzott
 | Javítás utáni visszaellenőrzés nem történt | A termékkódot nem javítottuk |
 | Lint külön kontrollminta nem készült | Helyette a hamis negatív (SV-01) dokumentálva |
 
-## 11. MI-közreműködés
+## 11. Munkamegosztás és MI-közreműködés
 
-A dokumentumok MI-segédlettel készültek. A 2026.12.04-i funkcionális futtatót, a futtatást, a kódáttekintést és e riport szövegét Claude Code készítette a csapat kérésére; az eredmények a mellékelt gépi kimenetekből származnak. Részletek: [kiegészítő munkanyag](Compose_Tetris_Kiegeszitesek.md).
+| Munkarész | Készítette |
+|---|---|
+| Tesztterv, környezet, Lint/Detekt elemzés, 50 esetes funkcionális specifikáció, JUnit-csomag, lefedettségmérés, köztes riport (M1–M2) | A csapat, MI-segédlettel |
+| Funkcionális futtató és végrehajtás, hibapróbák, M3 kódáttekintés, hibajegyzék, súlyos szabálysértések elemzése, e riport és az M3 GitLab-issue-k (2026.12.04.) | Claude Code (MI) a csapat kérésére |
+| Végső ellenőrzés: a dokumentumok, számok és bizonyítékok egyeztetése, a követelményekkel való összevetés (2026.12.04.) | Claude Code (MI) |
+
+Az eredmények a mellékelt gépi kimenetekből származnak. Részletek: [kiegészítő munkanyag](Compose_Tetris_Kiegeszitesek.md).
 
 ## 12. Jóváhagyás
 
-**Jóváhagyó:** KITÖLTENDŐ · **Dátum:** KITÖLTENDŐ
+**Jóváhagyó:** – (a dokumentum még nincs jóváhagyva)

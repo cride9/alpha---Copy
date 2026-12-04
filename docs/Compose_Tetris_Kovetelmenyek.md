@@ -11,8 +11,8 @@ Az alábbi megfeleltetés a [riportkiírás](https://okt.inf.szte.hu/tesztalap/g
 | Dokumentumazonosító, cím, dátum | 1 | A riport címe és 1. fejezete. |
 | Verziókövetési adatok | 1 | 1.3. alfejezet, mérési alapcommit, fájltörténet, !2 MR. |
 | Strukturált dokumentum | 1 | Nyolc számozott fejezet; a minta szerinti külön szoftver-, csapattag- és verziótörténeti alfejezet. |
-| Dokumentált GitLab-issue | 2 | [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8), a riport hivatkozásával. |
-| Becsült ráfordítás az issue-ban | 2 | #8: 36h estimate és `estimate:36h` címke. |
+| Dokumentált GitLab-issue | 2 | 1. fejezet (#11) | Kész |
+| Becsült ráfordítás az issue-ban | 2 | 1. fejezet (#11, 18 h) | Kész |
 
 A leadási formátum **Markdown (`.md`)**, a [kurzuskövetelmények](https://okt.inf.szte.hu/tesztalap/gyakorlat/kovetelmenyek/) szerint. A fájl a csapat GitLab-repójában érhető el; a #8 issue-ból közvetlenül megnyitható. Az issue estimate értéke 36h (a felületen 4d 4h), címkéje `estimate:36h`; a november 1-jei ellenőrzéskor mindkettő szerepelt.
 
@@ -66,7 +66,7 @@ Forrás: [féléves menetrend](https://okt.inf.szte.hu/tesztalap/menetrend/). Cs
 | Tesztelési feladat | 1 | 3. | Kész |
 | Projekttermékek | 1 | 4. | Kész |
 | Elért eredmények | 2 | 5. | Kész |
-| Tényleges idő és erőforrások | 2 | 6. | **Csapat: tényleges órák** |
+| Tényleges idő és erőforrások | 2 | 6. | Kész: utólagos személyenkénti becslés (40 h) és erőforrások |
 | Kódalapú eredmények (10 súlyos szabálysértés) | 5 | 7. | Kész (11 + lefedettség) |
 | Nem kódalapú eredmények (50 funkcionális teszt) | 5 | 8. | Kész |
-| Projektmenedzsment: issue-k és emlékeztetők | 5 | 9. | **Csapat: M3 issue-k és emlékeztetők** |
+| Projektmenedzsment: issue-k és emlékeztetők | 5 | 9. | Részleges: issue-k kész, emlékeztető nincs |

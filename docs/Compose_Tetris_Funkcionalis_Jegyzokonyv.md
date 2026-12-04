@@ -133,5 +133,5 @@ Megjelenési próbák (képernyőkép): [rendszer sötét téma](../reports/func
 |---|---|
 | Legalább 50 különálló eset végrehajtva PASS/FAIL értékeléssel | Igen (50, automatizált futás emulátoron) |
 | Másodlagos környezet alappróbái lefutottak | Nem: BUG-01 miatt 1 FAIL, 10 BLOCKED |
-| Minden hibához reprodukálható bejelentés és bizonyíték | A [hibajegyzék](Compose_Tetris_Hibajegyek.md) elkészült; a GitLab-issue-k rögzítése a csapat feladata |
+| Minden hibához reprodukálható bejelentés és bizonyíték | Igen: [hibajegyzék](Compose_Tetris_Hibajegyek.md), GitLab #12–#22 |
 | Eredmények összesítése és tesztjelentés | [Végső riport](Compose_Tetris_Vegso_Riport.md) |
