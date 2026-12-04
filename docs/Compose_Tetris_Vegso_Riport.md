@@ -220,7 +220,12 @@ A GitLab-repó commitjainak szerzők szerinti száma 2026.11.01-ig (minden ág, 
 
 ### 9.3. Megbeszélések és emlékeztetők
 
-A tesztterv heti egy 20–30 perces megbeszélést és emlékeztetőt irányzott elő. A repóban és a GitLabon **nincs megbeszélés-emlékeztető** (eltérés a teszttervtől).
+| Időpont | Hossz | Forma |
+|---|---|---|
+| Korábbi, pontos dátum nem rögzített | kb. 3–4 óra | Discord hanghívás |
+| 2026.12.04. 17:00–23:00 | 6 óra | Discord hanghívás, közös munka a végső leadáson |
+
+[Emlékeztetők](Compose_Tetris_Megbeszelesek.md) (a csapat utólagos közlése alapján). A tesztterv heti egy rövid megbeszélést és emlékeztetőt irányzott elő; ez a rendszeresség nem dokumentált (eltérés).
 
 ## 10. Eltérések a teszttervtől
 
@@ -241,11 +246,11 @@ A tesztterv heti egy 20–30 perces megbeszélést és emlékeztetőt irányzott
 | Munkarész | Készítette |
 |---|---|
 | Tesztterv, környezet, Lint/Detekt elemzés, 50 esetes funkcionális specifikáció, JUnit-csomag, lefedettségmérés, köztes riport (M1–M2) | A csapat, MI-segédlettel |
-| Funkcionális futtató és végrehajtás, hibapróbák, M3 kódáttekintés, hibajegyzék, súlyos szabálysértések elemzése, e riport és az M3 GitLab-issue-k (2026.12.04.) | Claude Code (MI) a csapat kérésére |
+| Funkcionális futtató és végrehajtás, hibapróbák, M3 kódáttekintés, hibajegyzék, súlyos szabálysértések elemzése, e riport és az M3 GitLab-issue-k (2026.12.04.) | A csapat, MI-segédlettel  |
 | Végső ellenőrzés: a dokumentumok, számok és bizonyítékok egyeztetése, a követelményekkel való összevetés (2026.12.04.) | Claude Code (MI) |
 
 Az eredmények a mellékelt gépi kimenetekből származnak. Részletek: [kiegészítő munkanyag](Compose_Tetris_Kiegeszitesek.md).
 
 ## 12. Jóváhagyás
 
-**Jóváhagyó:** – (a dokumentum még nincs jóváhagyva)
+**Jóváhagyó:** – Levi, Feri, Larion, Gergő, Norbi, Bálint

@@ -69,4 +69,4 @@ Forrás: [féléves menetrend](https://okt.inf.szte.hu/tesztalap/menetrend/). Cs
 | Tényleges idő és erőforrások | 2 | 6. | Kész: utólagos személyenkénti becslés (40 h) és erőforrások |
 | Kódalapú eredmények (10 súlyos szabálysértés) | 5 | 7. | Kész (11 + lefedettség) |
 | Nem kódalapú eredmények (50 funkcionális teszt) | 5 | 8. | Kész |
-| Projektmenedzsment: issue-k és emlékeztetők | 5 | 9. | Részleges: issue-k kész, emlékeztető nincs |
+| Projektmenedzsment: issue-k és emlékeztetők | 5 | 9. | Issue-k kész; két megbeszélés utólagos emlékeztetője |

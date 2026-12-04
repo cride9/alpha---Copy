@@ -22,6 +22,7 @@ A 47/3 értékelés az időszakosan elakadó F-048-at hibásnak veszi; az esetek
 ## Dokumentumok
 
 - [Végső riport](docs/Compose_Tetris_Vegso_Riport.md)
+- [Megbeszélés-emlékeztetők](docs/Compose_Tetris_Megbeszelesek.md)
 - [Köztes riport](docs/Compose_Tetris_Koztes_Riport.md)
 - [Tesztterv](docs/Compose_Tetris_Tesztterv.md) és [követelménykövetés](docs/Compose_Tetris_Kovetelmenyek.md)
 - [Funkcionális specifikáció](docs/Compose_Tetris_Funkcionalis_Tesztek.md), [végrehajtási jegyzőkönyv](docs/Compose_Tetris_Funkcionalis_Jegyzokonyv.md), [hibajegyzék](docs/Compose_Tetris_Hibajegyek.md)
