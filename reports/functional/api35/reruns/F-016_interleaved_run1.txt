@@ -1,0 +1,9 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: line clearing animation started [observed: status=LineClearing score=0 line=0 level=1 mute=true piece=[] bricks=15]
+taps sent while LineClearing: 11 of 15 (5 move, 5 rotate, 5 drop)
+ok: inputs were sent during the animation [observed: 11]
+settled within 6 s: true
+ok: no overlap and still playing [observed: status=Running score=124 line=1 level=1 mute=true piece=[(4, 22), (4, 23), (3, 22), (3, 23)] bricks=7]
+FAILED CHECK: exactly one line, 112 points [observed: status=Running score=124 line=1 level=1 mute=true piece=[(4, 22), (4, 23), (3, 22), (3, 23)] bricks=7]

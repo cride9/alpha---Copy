@@ -1,0 +1,39 @@
+{
+  "upstream_commit": "234416c455cd0b5524b7f2a7e91aaa9f6206457a",
+  "collected_at_utc": "2026-11-01T17:00:57.974920+00:00",
+  "files": [
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/ExampleUnitTest.kt",
+      "sha256": "ab63832edd09f68c761c8de060d4ca706fb39da992c8a3e9ab88485370f75be0"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/BrickTest.kt",
+      "sha256": "3097a6914125e973a7243d5729a90f3c4d5356c67cc74615231dd7531edf90ec"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/GameActionIntegrationTest.kt",
+      "sha256": "176ea4b42e30385fc97ab14278b1fb59b0407956b66ae282841023d94f602b22"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/LineClearingIntegrationTest.kt",
+      "sha256": "08c535914ac4cae3bff0627d09dd7aff0fec567ff74e23a9da49124be0a943ba"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/ScoreTest.kt",
+      "sha256": "e238a0d1eb34ba8f7f42c45b1b08c9d4ce1f38b2ab37b2d17c21e2898d868e1c"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/ShapeContractTest.kt",
+      "sha256": "724cff0d4843300a72a123e4168d44506fb809215e9c1bd71aa038c3d7920a9d"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/SpiritTest.kt",
+      "sha256": "0ddbc4d6dc219ad7f4a8e87ea8011b1d8c8e1242f3c81721b57b333a13c57e27"
+    },
+    {
+      "path": "app/src/test/java/com/jetgame/tetris/logic/ViewStateTest.kt",
+      "sha256": "e46ff478b7e265cb90260b9c10be55c6f9c42465f0274aa59731ba4975f31b29"
+    }
+  ],
+  "test_build_gradle_sha256": "fa48b112dd9f8e14f428f9ff1f9fb5ea9a89387fffc9f5e1a8665ecb9f067c8e"
+}

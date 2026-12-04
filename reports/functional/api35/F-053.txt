@@ -1,0 +1,3 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+FAILED CHECK: a game paused by the player stays paused after returning [observed: Running]

@@ -1,13 +1,13 @@
 # Tesztterv – Compose Tetris
 
-## Dokumentumadatok 
+## Dokumentumadatok
 
-**Dokumentumazonosító:** ALPHA-TETRIS-IN1091LA8  
-**Dátum:** 2026.10.09.<br>
-**Tantárgy:** Szoftvertesztelés összevont színtér gy.  
-**Félév:** 2026/2027. I. félév  
-**Verzió:** 1.3-tervezet<br>
-**Állapot:** csapatfelülvizsgálatra és jóváhagyásra előkészített tervezet.
+**Dokumentumazonosító:** ALPHA-TETRIS-IN1091LA8
+**Dátum:** 2026.12.04.<br>
+**Tantárgy:** Szoftvertesztelés összevont színtér gy.
+**Félév:** 2026/2027. I. félév
+**Verzió:** 1.7<br>
+**Állapot:** M2 alapján aktualizált tesztterv; az eszközös végrehajtás M3 szakaszra ütemezve.
 
 **Készítők:**
 
@@ -26,14 +26,18 @@
 | 1.1-tervezet | 2026.09.26. | Átdolgozás a hivatalos Test Plan minta fejezetei és sorrendje szerint. |
 | 1.2-tervezet | 2026.10.09. | A külön helyi példány JUnit/IntelliJ-környezeti kiegészítése. |
 | 1.3-tervezet | 2026.10.09. | Az 1.2 JUnit-kiegészítéseinek átvétele; igazolt forrás/buildverzió, hétfői határidők, súlyos statikus találatok követelménye, részletes teszttermékek és javított kapacitásszámítás. |
+| 1.4-tervezet | 2026.11.01. | Újrafuttatott 87 JUnit-teszt és statikus eredmények; GitHub-forrás / GitLab-eredmények szétválasztása; aktuális issue-k és M2-elmaradás. |
+| 1.5 | 2026.11.01. | A telefonos tesztvégrehajtás átütemezése M3-ra; a köztes beszámolóhoz igazított terv/tény. |
+| 1.6 | 2026.11.01. | Szövegjavítás: a telefonos végrehajtás átütemezésének indoklása pontosítva, a köztes riporttal egyeztetett megfogalmazás. |
+| 1.7 | 2026.12.04. | M3 zárás: végrehajtási eredmények és eltérések a [végső riportban](Compose_Tetris_Vegso_Riport.md); a tervszöveg nem változott. |
 
-**Kapcsolódó GitLab-issue:** https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1  
-**A tesztterv elkészítésének becsült ráfordítása:** 18 személyóra, az issue-ban is rögzítendő.  
-**Dokumentum tervezett helye:** `docs/`.
+**Kapcsolódó GitLab-issue:** https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1
+**A tesztterv elkészítésének becsült ráfordítása:** 18 személyóra.
+**Dokumentum helye:** `docs/`.
 
-**Alkalmazott minta:** [SZTE – Test Plan](https://okt.inf.szte.hu/tesztalap/gyakorlat/test_plan/). A tartalom Compose Tetrisre szabott tervezet; a munkamegosztás és a becslések a csapat által véglegesítendők. A dokumentum ChatGPT segítségével készült; a felhasznált promptok és a közreműködés leírása a [kiegészítő munkanyagban](Compose_Tetris_Kiegeszitesek.md) található.
+**Alkalmazott minta:** [SZTE – Test Plan](https://okt.inf.szte.hu/tesztalap/gyakorlat/test_plan/). A tartalom a Compose Tetris projekt hatókörét, munkamegosztását és tervezett ráfordításait rögzíti. A dokumentum ChatGPT segítségével készült; a felhasznált promptok és a közreműködés leírása a [kiegészítő munkanyagban](Compose_Tetris_Kiegeszitesek.md) található.
 
-## Bevezetés 
+## Bevezetés
 
 Ez a dokumentum az ALPHA csapat által a 2026/2027. tanév Szoftvertesztelés kurzusához választott **Compose Tetris** alkalmazás teszttervét tartalmazza.
 
@@ -45,11 +49,11 @@ A statikus vizsgálat az `app` modul saját Kotlin-forráskódjára, manifestjé
 
 A funkcionális tesztelés az Android-alkalmazás játéklogikáját és kezelőfelületét vizsgálja. Tesztbázisként a projekt README-jét, az elérhető forráskódot és az ezek alapján egyeztetett elvárt működést használjuk. A dokumentációban nem rögzített viselkedést a végrehajtás előtt tisztázzuk; a jelenlegi implementáció önmagában nem igazolja a helyességet. Például a kód a sortörlési pontokon felül alakzatonként 12 pontot ad, és 10-ben korlátozza a szintet.
 
-**Tesztelt verzió:** az upstream `234416c455cd0b5524b7f2a7e91aaa9f6206457a` commitja alapján készült `software/compose-tetris` másolat. A main források változatlanok; a tesztfüggőségek és a helyi JUnit-csomag kiegészítések. Az APK SHA-256 és fájlonkénti forrásazonosítás a [környezeti leírásban](Compose_Tetris_Kornyezet.md) szerepel. Új GitLab-commit még nincs, mert a csapat maga végzi a commitot és push-t.
+**Tesztelt verzió:** az upstream `234416c455cd0b5524b7f2a7e91aaa9f6206457a` commitjához tartozó helyi GitHub-checkout és a saját tesztekkel kiegészített munkapéldány. A main források változatlanok; a tesztfüggőségek és a helyi JUnit-csomag kiegészítések. Az APK SHA-256 és fájlonkénti forrásazonosítás a [környezeti leírásban](Compose_Tetris_Kornyezet.md) szerepel. A forrás a GitHub-projektben és a helyi munkapéldányban marad; a GitLab `feature/koztesriport` ágán dokumentáció és eredmények szerepelnek, kapcsolódó MR: !2.
 
-## Feltételezések és korlátozások 
+## Feltételezések és korlátozások
 
-A teljes forrásprojektet beszereztük; a próbabuild sikeres. A működő Androidos futtatás külön ellenőrzendő, az ADB eszközlistája 2026.10.09-én üres volt. A korábbi szöveges forráskivonat hiánya ezért már nem buildblokkoló, az emulátor/eszköz hiánya továbbra is funkcionális korlát.
+A teljes forrásprojekt rendelkezésre áll, a build és a 87 JUnit-teszt sikeres. A telefonos funkcionális tesztvégrehajtás M3-ban következik; megfelelő Android-emulátor is használható. A november 1-jei ADB-lista üres.
 
 A csapat mind a hat tagjának hozzá kell férnie a GitLab-projekthez. Legalább egy megfelelő fejlesztői gépet és két Android-emulátorprofilt tervezünk használni. Fizikai telefonon további ellenőrzés végezhető, ha rendelkezésre áll ilyen eszköz.
 
@@ -57,7 +61,7 @@ Kizárólag az Android-alkalmazás kiválasztott verzióját teszteljük. Nem r�
 
 A véletlen alakzatsorrend és a magas szintek elérése megnehezítheti egyes tesztek előkészítését. Ezekhez reprodukálható pályaállapotokat és dokumentált debug-előkészítést tervezünk. Tesztsegéd jelenleg nincs igazoltan rendelkezésre állóként kezelve; ha szükséges, külön feladatban készül, változatlan játékszabályokkal. Tesztadatként személyes vagy érzékeny adatot nem használunk.
 
-## Kommunikáció 
+## Kommunikáció
 
 Az oktatóval hivatalos egyetemi e-mail-címen és a kurzus CooSpace-felületén kommunikálunk. Nyilvános kurzuskérdések a fórumra kerülhetnek; személyes ügyeket e-mailben egyeztetünk.
 
@@ -65,7 +69,7 @@ A feladatokat, becsléseket, hibákat és döntéseket GitLab-issue-kban vezetj�
 
 A gyors csapatkommunikációhoz közös Discord-csatornát javasolunk. Hetente egy 20–30 perces megbeszélést tartunk, amelyről rövid emlékeztető készül. A szokásos válaszidő 24–48 óra; a munkát blokkoló problémákat az észlelés napján jelezzük. A kapcsolattartó Komáromi Norbert László.
 
-## Kockázatkezelés 
+## Kockázatkezelés
 
 A kockázatok bekövetkezési esélyét és súlyosságát egyaránt Alacsony (1) – Közepes (2) – Magas (3) skálán értékeljük. A két érték szorzata adja a **kockázati szintet**: 1–2 pont Alacsony, 3–4 pont Közepes, 6 pont Magas, 9 pont Kritikus kockázatot jelent.
 
@@ -103,7 +107,7 @@ A kockázatokat a heti megbeszélésen áttekintjük. A koordinátor gondoskodik
 
 ## Tesztmegközelítés
 
-### Teszttípusok 
+### Teszttípusok
 
 Két tesztelési feladatot végzünk:
 
@@ -112,7 +116,7 @@ Két tesztelési feladatot végzünk:
 
 A statikus kódelemzés statikus tesztelési technika; a funkcionális tesztelés dinamikus tesztelés. Az esetleges javításokat megerősítő teszttel, az érintett működést regressziós tesztekkel ellenőrizzük. A játéklogikát kiegészítő helyi JUnit-egység- és integrációs tesztek támogatják; ezek nem helyettesítik a vállalt 25/50 Androidos funkcionális esetet, és nem változtatják meg a két választott projektfeladatot.
 
-### Teszttechnikák 
+### Teszttechnikák
 
 **Statikus vizsgálat:** Android Lint futtatása az `app` modulon, szükség esetén a projekt Kotlin-verziójával kompatibilis Detekt használata. A találatokat egyenként értékeljük: valódi probléma vagy téves pozitív jelzés, kiváltó ok, lehetséges következmény, javítási javaslat és becsült ráfordítás.
 
@@ -125,7 +129,7 @@ A statikus kódelemzés statikus tesztelési technika; a funkcionális tesztelé
 
 A tervezett készlet legalább 50 különálló esetből áll. Lefedi az indítást, vezérlést, alakzatokat, pontozást, szinteket, hangot és kijelzőket. Minden esethez előfeltétel, bemenet, pontos lépések és elvárt eredmény készül. A nehezen elérhető pályaállapotok előkészítését külön dokumentáljuk.
 
-### Teszttermékek 
+### Teszttermékek
 
 - A tesztterv és a tesztelt forrásverzió azonosítása.
 - A statikus elemzés hatóköre, eszközverziói és konfigurációja.
@@ -139,7 +143,7 @@ A tervezett készlet legalább 50 különálló esetből áll. Lefedi az indít�
 
 A dokumentumokat Markdown-formátumban, a kapcsolódó bizonyítékokat azonosítóval ellátva tároljuk a csapat GitLab-repójában. Az előzetes tesztötletek és az issue-ba másolható szöveg a [kiegészítő munkanyagban](Compose_Tetris_Kiegeszitesek.md) találhatók.
 
-### Belépési és kilépési feltételek 
+### Belépési és kilépési feltételek
 
 **Statikus tesztelés – belépési feltételek:**
 
@@ -170,7 +174,7 @@ A dokumentumokat Markdown-formátumban, a kapcsolódó bizonyítékokat azonosí
 
 Blokkoló hiba vagy környezetprobléma esetén az érintett eseteket felfüggesztjük, az akadályt rögzítjük, majd annak megszűnése után folytatjuk. Nyitott hibák mellett is készülhet zárójelentés; a nem teljesített kilépési feltételeket abban egyértelműen feltüntetjük.
 
-### Tesztkörnyezet 
+### Tesztkörnyezet
 
 **Funkcionális teszteléshez:**
 
@@ -197,9 +201,9 @@ Blokkoló hiba vagy környezetprobléma esetén az érintett eseteket felfügges
 
 A funkcionális emulátorprofilok és IDE-k tervezett környezetek. Az igazolt környezet és a sikeres `assembleDebug`, `lintDebug`, `testDebugUnitTest` eredmények a [környezeti leírásban](Compose_Tetris_Kornyezet.md) és [tesztriportban](Compose_Tetris_Egysegtesztek.md) szerepelnek. Minden Androidos futtatás a tényleges eszközt és telepített APK-t azonosítja.
 
-## Ütemezés 
+## Ütemezés
 
-Az alábbi diagram és táblázat a belső ütemezés 2026.10.09-i frissítése. A csapat hétfői gyakorlata és a nyilvános menetrend alapján M2: **2026.11.01. vasárnap 08:00**, bemutató november 2.; végső riport: **2026.12.06. vasárnap 08:00**. A tesztterv korábbi szeptember 28-i dátuma a szeptember 27-i vasárnap reggeli határidő helyett szerepelt. Eltérő CooSpace-közlés elsőbbséget élvez. Minden időpont budapesti helyi idő.
+Az alábbi diagram és táblázat a 2026.10.09-én rögzített tervbázis; az elmúlt dátumok nem teljesítési igazolások. A november 1-jei eltéréseket és aktualizált M3-célokat a [köztes riport](Compose_Tetris_Koztes_Riport.md) 6–8. fejezete tartalmazza. A csapat hétfői gyakorlata és a nyilvános menetrend alapján M2: **2026.11.01. vasárnap 08:00**, bemutató november 2.; végső riport: **2026.12.06. vasárnap 08:00**. A tesztterv korábbi szeptember 28-i dátuma a szeptember 27-i vasárnap reggeli határidő helyett szerepelt. Eltérő CooSpace-közlés elsőbbséget élvez. Minden időpont budapesti helyi idő.
 
 ```mermaid
 gantt
@@ -212,7 +216,7 @@ gantt
     section Tesztelés
     Statikus elemzés :a3, 2026-10-09, 2026-10-23
     Funkcionális esetek tervezése :a4, 2026-10-09, 2026-10-16
-    Funkcionális végrehajtás :a5, 2026-10-16, 2026-11-14
+    Funkcionális végrehajtás M3 :a5, 2026-11-02, 2026-11-14
     Visszaellenőrzés és regresszió :a6, 2026-11-14, 2026-11-21
     section Riportok
     Köztes riport :a7, 2026-10-23, 2026-10-30
@@ -225,7 +229,7 @@ gantt
 | Környezet előkészítése | 10.09–10.16 | 12 személyóra |
 | Statikus elemzés és jelentés | 10.09–10.23; súlyos találatok véglegesítése M3-ig | 72 személyóra |
 | Funkcionális esetek és tesztadatok tervezése | 10.09–10.16 | 36 személyóra |
-| Funkcionális végrehajtás és hibajegyek | 10.16–11.14; legalább 25 eset 10.23-ig | 14 személyóra |
+| Funkcionális végrehajtás és hibajegyek | M3: 11.02–11.14; első 25 eset 11.08-ig, eszköz biztosítása után | 14 személyóra |
 | Visszaellenőrzés és regresszió | 11.14–11.21 | 20 személyóra |
 | Köztes riport | 10.23–10.30; leadás: 11.01 08:00 | 36 személyóra |
 | Végső riport | 11.21–11.30; leadás: 12.06 08:00 | 18 személyóra |
@@ -235,7 +239,7 @@ gantt
 | **Elméleti kapacitásból fennmaradó keret** | Nem ténylegesen ledolgozott idő | **178 személyóra** |
 | **Korábbi képlet javított kapacitásértéke** | Csapat által még ellenőrzendő | **420 személyóra** |
 
-A becslések a csapattagok összeadott munkaórái. A köztes riport belső célja az első statikus jelentés és legalább 25 végrehajtott funkcionális eset, a végső cél 50. Az eredeti nyolc munkacsomag becslése változatlan. A kiegészítő JUnit és külön M2-review 16 órája tervezett többlet, a riportban indokolt eltérés. A funkcionális 14 órás keret az állapot-előkészítés és bizonyítékmentés után újrabecsülendő.
+A becslések a csapattagok összeadott munkaórái. Az aktualizált M2 célja az első statikus jelentés, az 50 részletes funkcionális specifikáció és a kiegészítő JUnit-eredmények összegzése. Az első 25 eszközös esetet M3-ra ütemezzük át; a végső cél továbbra is 50 végrehajtott eset. Az eredeti nyolc munkacsomag becslése változatlan. A kiegészítő JUnit és külön M2-review 16 órája tervezett többlet, a riportban indokolt eltérés. A funkcionális 14 órás keret az állapot-előkészítés és bizonyítékmentés után újrabecsülendő.
 
 A korábbi kreditből számolt elméleti kapacitásban számtani hiba volt. A használt képletet az alábbiak javítják; a kreditérték és a képlet intézményi érvényességét nem igazoltuk. A 420 óra **nem igazolt rendelkezésre álló kapacitás és nem teljesített munka**, ezért ütemezési döntést a 242 órás feladatalapú becslésre és a csapat tényleges elérhetőségére kell alapozni.
 
@@ -246,7 +250,7 @@ A korábbi kreditből számolt elméleti kapacitásban számtani hiba volt. A ha
 
 A becslések a csapat felülvizsgálata után módosíthatók. A JR2-nél szereplő 8 óra a minimálisan fenntartandó operatív tartalék, nem a teljes elméleti maradványkeret.
 
-## Felelősségi körök 
+## Felelősségi körök
 
 Az alábbi munkamegosztás tervezett; a tényleges hozzájárulásokat a GitLab-feladatokban és riportokban rögzítjük.
 
@@ -261,9 +265,12 @@ Az alábbi munkamegosztás tervezett; a tényleges hozzájárulásokat a GitLab-
 
 Helyettesítési és felülvizsgálati párok: Acsai Gergő–Bartl Bálint; Juhász Ferenc Márk–Kamarás Levente; Komáromi Norbert László–Szabó Larion. Minden fontos jelentést a szerzőn kívül legalább egy csapattárs ellenőriz.
 
-## Jóváhagyó 
+## Oktatói értékelés és csapattársi review
 
-**Jóváhagyásra kijelölt személy:** Dr. Tóth László, gyakorlatvezető.  
-**Jóváhagyás állapota:** függőben.  
-**Jóváhagyás dátuma:** a tényleges jóváhagyás után rögzítendő.  
-**Jóváhagyás hivatkozása:** a kapcsolódó GitLab- vagy CooSpace-bejegyzés, amikor rendelkezésre áll.
+Az oktatói értékelés a kapcsolódó GitLab- vagy CooSpace-bejegyzés alapján követhető. A következő dokumentumreview-szakaszban a szerzőn kívüli csapattag a felülvizsgált verziót, az észrevételeket és a döntést a #9 feladatban rögzíti.
+
+## November 1-jei állapot és tervkövetés
+
+A köztes szakaszban elkészült az első statikus riport, az 50 esetes funkcionális specifikáció és a JUnit-eredmények összesítése. Az új futás 87/87 PASS, a debug build sikeres, a Lint 23 warning/0 error és a Detekt 101 jelzés eredményű. A [köztes riport](Compose_Tetris_Koztes_Riport.md) a méréseket és a tervtől való eltéréseket összegzi.
+
+A telefonos tesztek még nem futottak le. Az eredetileg M2-re tervezett 25 eset M3-ra került; az első csoport belső célja november 8., a teljes 50-es katalógusé november 14., eszköz biztosítását követően. A november 2-i bemutató és a december 6. 08:00 végső feltöltési határidő változatlan. Az API 21 alappróba és az eszközös regresszió ugyancsak M3-feladat.

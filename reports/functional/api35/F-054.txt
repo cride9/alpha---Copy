@@ -1,0 +1,9 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+ok: fixture sync: automatic tick observed
+activity recreated: true
+ok: fixture sync: automatic tick observed
+sound starts before rotation: 1
+ok: score and board survive rotation [observed: status=Running score=36 line=2 level=1 mute=false piece=[(4, 16), (4, 17), (4, 18), (4, 19)] bricks=1]
+FAILED CHECK: all 8 control labels fully visible in landscape [observed: 3]
+FAILED CHECK: sound still plays after rotation [observed: 0]

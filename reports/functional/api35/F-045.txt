@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: same activity instance returned
+ok: paused while in background [observed: Paused]
+ok: no progress during 3 s in background; board and score kept [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=1]

@@ -1,4 +1,4 @@
-F:\GitHub\alpha\software\compose-tetris\app\src\main\AndroidManifest.xml:14: Warning: Redundant label can be removed [RedundantLabel]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\AndroidManifest.xml:14: Warning: Redundant label can be removed [RedundantLabel]
             android:label="@string/app_name"
             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -7,40 +7,40 @@ F:\GitHub\alpha\software\compose-tetris\app\src\main\AndroidManifest.xml:14: War
    the application tag. Since the application has already specified the same
    label, the label on this activity can be omitted.
 
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:48: Warning: A newer version of androidx.core:core-ktx than 1.7.0 is available: 1.19.1 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:48: Warning: A newer version of androidx.core:core-ktx than 1.7.0 is available: 1.19.1 [GradleDependency]
     implementation 'androidx.core:core-ktx:1.7.0'
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:49: Warning: A newer version of androidx.appcompat:appcompat than 1.4.1 is available: 1.8.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:49: Warning: A newer version of androidx.appcompat:appcompat than 1.4.1 is available: 1.8.0 [GradleDependency]
     implementation 'androidx.appcompat:appcompat:1.4.1'
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:50: Warning: A newer version of com.google.android.material:material than 1.5.0 is available: 1.14.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:50: Warning: A newer version of com.google.android.material:material than 1.5.0 is available: 1.14.0 [GradleDependency]
     implementation 'com.google.android.material:material:1.5.0'
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:51: Warning: A newer version of androidx.compose.ui:ui than 1.1.1 is available: 1.12.1 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:51: Warning: A newer version of androidx.compose.ui:ui than 1.1.1 is available: 1.12.1 [GradleDependency]
     implementation "androidx.compose.ui:ui:$compose_version"
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:52: Warning: A newer version of androidx.compose.material:material than 1.1.1 is available: 1.12.1 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:52: Warning: A newer version of androidx.compose.material:material than 1.1.1 is available: 1.12.1 [GradleDependency]
     implementation "androidx.compose.material:material:$compose_version"
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:53: Warning: A newer version of androidx.compose.ui:ui-tooling than 1.1.1 is available: 1.12.1 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:53: Warning: A newer version of androidx.compose.ui:ui-tooling than 1.1.1 is available: 1.12.1 [GradleDependency]
     implementation "androidx.compose.ui:ui-tooling:$compose_version"
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:54: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.5.0-alpha05 is available: 2.12.0-alpha04 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:54: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.5.0-alpha05 is available: 2.12.0-alpha05 [GradleDependency]
     implementation "androidx.lifecycle:lifecycle-viewmodel-compose:2.5.0-alpha05"
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:55: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.4.1 is available: 2.11.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:55: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.4.1 is available: 2.11.0 [GradleDependency]
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.4.1'
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:56: Warning: A newer version of androidx.activity:activity-compose than 1.4.0 is available: 1.13.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:56: Warning: A newer version of androidx.activity:activity-compose than 1.4.0 is available: 1.13.0 [GradleDependency]
     implementation 'androidx.activity:activity-compose:1.4.0'
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:59: Warning: A newer version of androidx.test.ext:junit than 1.1.2 is available: 1.3.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:59: Warning: A newer version of androidx.test.ext:junit than 1.1.2 is available: 1.3.0 [GradleDependency]
     androidTestImplementation 'androidx.test.ext:junit:1.1.2'
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:60: Warning: A newer version of androidx.test.espresso:espresso-core than 3.3.0 is available: 3.7.0 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:60: Warning: A newer version of androidx.test.espresso:espresso-core than 3.3.0 is available: 3.7.0 [GradleDependency]
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.3.0'
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\build.gradle:61: Warning: A newer version of androidx.compose.ui:ui-test-junit4 than 1.1.1 is available: 1.12.1 [GradleDependency]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\build.gradle:61: Warning: A newer version of androidx.compose.ui:ui-test-junit4 than 1.1.1 is available: 1.12.1 [GradleDependency]
     androidTestImplementation "androidx.compose.ui:ui-test-junit4:$compose_version"
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -51,7 +51,7 @@ F:\GitHub\alpha\software\compose-tetris\app\build.gradle:61: Warning: A newer ve
    However, you may simply not be aware that a more recent version is
    available, and that is what this lint check helps find.
 
-F:\GitHub\alpha\software\compose-tetris\app\src\main\java\com\jetgame\tetris\ui\GameScreen.kt:319: Warning: Optional Modifier parameter should have a default value of Modifier [ModifierParameter from androidx.compose.ui]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\java\com\jetgame\tetris\ui\GameScreen.kt:319: Warning: Optional Modifier parameter should have a default value of Modifier [ModifierParameter from androidx.compose.ui]
     modifier: Modifier = Modifier
     ~~~~~~~~
 
@@ -67,25 +67,25 @@ F:\GitHub\alpha\software\compose-tetris\app\src\main\java\com\jetgame\tetris\ui\
    Identifier: androidx.compose.ui
    Feedback: https://issuetracker.google.com/issues/new?component=612128
 
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The resource R.mipmap.ic_launcher appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The resource R.mipmap.ic_launcher appears to be unused [UnusedResources]
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
 ^
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\drawable\ic_launcher_background.xml:2: Warning: The resource R.drawable.ic_launcher_background appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\drawable\ic_launcher_background.xml:2: Warning: The resource R.drawable.ic_launcher_background appears to be unused [UnusedResources]
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
 ^
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\drawable-v24\ic_launcher_foreground.xml:1: Warning: The resource R.drawable.ic_launcher_foreground appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\drawable-v24\ic_launcher_foreground.xml:1: Warning: The resource R.drawable.ic_launcher_foreground appears to be unused [UnusedResources]
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
 ^
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml:2: Warning: The resource R.mipmap.ic_launcher_round appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml:2: Warning: The resource R.mipmap.ic_launcher_round appears to be unused [UnusedResources]
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
 ^
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.game_over_hint appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.game_over_hint appears to be unused [UnusedResources]
     <string name="game_over_hint">GAME OVER</string>
             ~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\values\themes.xml:22: Warning: The resource R.style.Theme_Composetetris_AppBarOverlay appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\values\themes.xml:22: Warning: The resource R.style.Theme_Composetetris_AppBarOverlay appears to be unused [UnusedResources]
     <style name="Theme.Composetetris.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\values\themes.xml:24: Warning: The resource R.style.Theme_Composetetris_PopupOverlay appears to be unused [UnusedResources]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\values\themes.xml:24: Warning: The resource R.style.Theme_Composetetris_PopupOverlay appears to be unused [UnusedResources]
     <style name="Theme.Composetetris.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -101,7 +101,7 @@ F:\GitHub\alpha\software\compose-tetris\app\src\main\res\values\themes.xml:24: W
    them (usually for performance reasons), use
    lint.unused-resources.exclude-tests=true.
 
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\drawable\ic_launcher.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\drawable\ic_launcher.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
 
    Explanation for issues of type "IconLauncherShape":
    According to the Android Design Guide
@@ -112,7 +112,7 @@ F:\GitHub\alpha\software\compose-tetris\app\src\main\res\drawable\ic_launcher.pn
    The unique silhouette implies that your launcher icon should not be a
    filled square.
 
-F:\GitHub\alpha\software\compose-tetris\app\src\main\res\drawable\ic_launcher.png: Warning: Found bitmap drawable res/drawable/ic_launcher.png in densityless folder [IconLocation]
+F:\GitHub\alpha - Copy\software\compose-tetris\app\src\main\res\drawable\ic_launcher.png: Warning: Found bitmap drawable res/drawable/ic_launcher.png in densityless folder [IconLocation]
 
    Explanation for issues of type "IconLocation":
    The res/drawable folder is intended for density-independent graphics such

@@ -1,0 +1,965 @@
+{
+  "cases": {
+    "F-001": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:17:29+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: control ◀ visible",
+        "ok: control ▶ visible",
+        "ok: control ▲ visible",
+        "ok: control ▼ visible",
+        "ok: control ROTATE visible",
+        "ok: control SOUNDS visible",
+        "ok: control PAUSE/RESUME visible",
+        "ok: control START/RESET visible",
+        "ok: welcome state [observed: status=Onboard score=0 line=0 level=1 mute=false piece=[] bricks=0]"
+      ],
+      "screenshots": [
+        "F-001_1_start.png"
+      ]
+    },
+    "F-002": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:17:39+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: Running after Reset [observed: status=Running score=0 line=0 level=1 mute=false piece=[] bricks=0]",
+        "ok: an active piece appears [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -2), (5, -1), (6, -1), (6, 0)] bricks=0]",
+        "ok: piece falls on the following tick [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -1), (5, 0), (6, 0), (6, 1)] bricks=0]",
+        "ok: exactly one 4-cell active piece [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -1), (5, 0), (6, 0), (6, 1)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-002_1_running.png"
+      ]
+    },
+    "F-003": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:17:49+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: score 0, lines 0, level 1 [observed: status=Running score=0 line=0 level=1 mute=false piece=[(9, -2), (9, -1), (9, 0), (9, 1)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-003_1_counters.png"
+      ]
+    },
+    "F-004": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:17:57+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: paused [observed: Paused]",
+        "ok: nothing changes for 2 s [observed: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-004_1_paused.png",
+        "F-004_2_after2s.png"
+      ]
+    },
+    "F-005": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:18:08+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: running again [observed: Running]",
+        "ok: piece moved down [observed: status=Running score=24 line=3 level=1 mute=true piece=[(5, 10), (5, 11), (5, 12), (5, 13)] bricks=0]",
+        "ok: score and lines kept [observed: status=Running score=24 line=3 level=1 mute=true piece=[(5, 10), (5, 11), (5, 12), (5, 13)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-005_1_paused.png",
+        "F-005_2_resumed.png"
+      ]
+    },
+    "F-006": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:18:18+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: paused state completely unchanged by game inputs [observed: status=Paused score=24 line=3 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-006_1_after.png"
+      ]
+    },
+    "F-007": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:18:29+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: returns to welcome state [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]",
+        "ok: empty board, score 0, lines 0, level 1 [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]"
+      ],
+      "screenshots": [
+        "F-007_1_before.png",
+        "F-007_2_after.png"
+      ]
+    },
+    "F-008": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:18:41+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: returns to welcome state [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]",
+        "ok: empty board, score 0, lines 0, level 1 [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]"
+      ],
+      "screenshots": [
+        "F-008_1_before.png",
+        "F-008_2_after.png"
+      ]
+    },
+    "F-009": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:18:52+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: fixture sync: automatic tick observed",
+        "ok: one cell move by (-1,0), shape unchanged [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 7), (4, 8), (4, 9), (4, 10)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-009_1_before.png",
+        "F-009_2_after.png"
+      ]
+    },
+    "F-010": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:01+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: fixture sync: automatic tick observed",
+        "ok: one cell move by (1,0), shape unchanged [observed: status=Running score=0 line=0 level=1 mute=true piece=[(6, 7), (6, 8), (6, 9), (6, 10)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-010_1_before.png",
+        "F-010_2_after.png"
+      ]
+    },
+    "F-011": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:10+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: fixture sync: automatic tick observed",
+        "ok: one cell move by (0,1), shape unchanged [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 8), (5, 9), (5, 10), (5, 11)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-011_1_before.png",
+        "F-011_2_after.png"
+      ]
+    },
+    "F-012": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:18+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: piece stays at x=0 after three presses [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, 5), (0, 6), (0, 7), (0, 8)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-012_1_wall.png"
+      ]
+    },
+    "F-013": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:27+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: piece stays at x=11 after three presses [observed: status=Running score=0 line=0 level=1 mute=true piece=[(11, 5), (11, 6), (11, 7), (11, 8)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-013_1_wall.png"
+      ]
+    },
+    "F-014": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:36+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: sideways move rejected [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=6]",
+        "ok: no overlap, obstacle kept [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=6]"
+      ],
+      "screenshots": [
+        "F-014_1_before.png",
+        "F-014_2_after.png"
+      ]
+    },
+    "F-015": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:19:44+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: no cell below y=23 [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=0]",
+        "ok: next tick locks the piece and brings the next one [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]"
+      ],
+      "screenshots": [
+        "F-015_1_floor.png",
+        "F-015_2_locked.png"
+      ]
+    },
+    "F-016": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:12:28+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: line clearing animation started [observed: status=LineClearing score=0 line=0 level=1 mute=true piece=[] bricks=15]",
+        "ok: all 5 drops were sent during the animation [observed: 5]",
+        "taps sent while LineClearing: 11 of 15 (5 move, 5 rotate, 5 drop)",
+        "ok: inputs were sent during the animation [observed: 11]",
+        "settled within 6 s: true",
+        "ok: exactly one line, 112 points [observed: status=Running score=112 line=1 level=1 mute=true piece=[(4, 1), (4, 0), (4, -1), (5, 0)] bricks=3]",
+        "ok: no overlap and still playing [observed: status=Running score=112 line=1 level=1 mute=true piece=[(4, 1), (4, 0), (4, -1), (5, 0)] bricks=3]"
+      ],
+      "screenshots": [
+        "F-016_1_after.png"
+      ]
+    },
+    "F-017": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:20:01+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: I turns horizontal with 4 cells inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 8), (5, 8), (6, 8), (7, 8)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-017_1_before.png",
+        "F-017_2_after.png"
+      ]
+    },
+    "F-018": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:06:34+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 1: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (5, 7)]]",
+        "ok: T rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 2: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (4, 8)]]",
+        "ok: T rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 3: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (5, 9)]]",
+        "ok: T rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 4: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]",
+        "ok: T rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: T: original orientation and x origin after 4 rotations [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]"
+      ],
+      "screenshots": [
+        "F-018_1_T-rot1.png",
+        "F-018_2_T-rot2.png",
+        "F-018_3_T-rot3.png",
+        "F-018_4_T-rot4.png"
+      ]
+    },
+    "F-019": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:20:19+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "piece [(0, 7), (0, 8), (0, 9), (0, 10)] -> [(0, 8), (1, 8), (2, 8), (3, 8)]",
+        "ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, 8), (1, 8), (2, 8), (3, 8)] bricks=0]",
+        "ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, 8), (1, 8), (2, 8), (3, 8)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-019_1_before.png",
+        "F-019_2_after.png"
+      ]
+    },
+    "F-020": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:20:28+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "piece [(11, 7), (11, 8), (11, 9), (11, 10)] -> [(8, 8), (9, 8), (10, 8), (11, 8)]",
+        "ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(8, 8), (9, 8), (10, 8), (11, 8)] bricks=0]",
+        "ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(8, 8), (9, 8), (10, 8), (11, 8)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-020_1_before.png",
+        "F-020_2_after.png"
+      ]
+    },
+    "F-021": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:20:36+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "piece [(4, 23), (5, 23), (6, 23), (7, 23)] -> [(5, 23), (5, 22), (5, 21), (5, 20)]",
+        "ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 23), (5, 22), (5, 21), (5, 20)] bricks=0]",
+        "ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 23), (5, 22), (5, 21), (5, 20)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-021_1_before.png",
+        "F-021_2_after.png"
+      ]
+    },
+    "F-022": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:20:46+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: colliding rotation rejected [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]",
+        "ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]",
+        "ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]"
+      ],
+      "screenshots": [
+        "F-022_1_before.png",
+        "F-022_2_after.png"
+      ]
+    },
+    "F-023": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:06:44+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: Z rotation 1: 4 distinct cells inside board [observed: [(4, 7), (5, 7), (5, 8), (6, 8)]]",
+        "ok: Z rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: Z rotation 2: 4 distinct cells inside board [observed: [(4, 9), (4, 8), (5, 8), (5, 7)]]",
+        "ok: Z rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: Z rotation 3: 4 distinct cells inside board [observed: [(6, 9), (5, 9), (5, 8), (4, 8)]]",
+        "ok: Z rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: Z rotation 4: 4 distinct cells inside board [observed: [(6, 7), (6, 8), (5, 8), (5, 9)]]",
+        "ok: Z rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: Z: original orientation and x origin after 4 rotations [observed: [(6, 7), (6, 8), (5, 8), (5, 9)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: S rotation 1: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (5, 7), (6, 7)]]",
+        "ok: S rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: S rotation 2: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (4, 8), (4, 7)]]",
+        "ok: S rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: S rotation 3: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (5, 9), (4, 9)]]",
+        "ok: S rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: S rotation 4: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (6, 8), (6, 9)]]",
+        "ok: S rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: S: original orientation and x origin after 4 rotations [observed: [(5, 7), (5, 8), (6, 8), (6, 9)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: I rotation 1: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (7, 8)]]",
+        "ok: I rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: I rotation 2: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (5, 6)]]",
+        "ok: I rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: I rotation 3: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (3, 8)]]",
+        "ok: I rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: I rotation 4: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (5, 10)]]",
+        "ok: I rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: I: original orientation and x origin after 4 rotations [observed: [(5, 7), (5, 8), (5, 9), (5, 10)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 1: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (5, 7)]]",
+        "ok: T rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 2: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (4, 8)]]",
+        "ok: T rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 3: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (5, 9)]]",
+        "ok: T rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: T rotation 4: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]",
+        "ok: T rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: T: original orientation and x origin after 4 rotations [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: O rotation 1: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (4, 7), (4, 8)]]",
+        "ok: O rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: O rotation 2: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (4, 9), (5, 9)]]",
+        "ok: O rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: O rotation 3: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (6, 9), (6, 8)]]",
+        "ok: O rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: O rotation 4: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (6, 7), (5, 7)]]",
+        "ok: O rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: O: original orientation and x origin after 4 rotations [observed: [(6, 8), (5, 8), (6, 7), (5, 7)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: L rotation 1: 4 distinct cells inside board [observed: [(4, 8), (4, 7), (5, 7), (6, 7)]]",
+        "ok: L rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: L rotation 2: 4 distinct cells inside board [observed: [(5, 9), (4, 9), (4, 8), (4, 7)]]",
+        "ok: L rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: L rotation 3: 4 distinct cells inside board [observed: [(6, 8), (6, 9), (5, 9), (4, 9)]]",
+        "ok: L rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: L rotation 4: 4 distinct cells inside board [observed: [(5, 7), (6, 7), (6, 8), (6, 9)]]",
+        "ok: L rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: L: original orientation and x origin after 4 rotations [observed: [(5, 7), (6, 7), (6, 8), (6, 9)]]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: J rotation 1: 4 distinct cells inside board [observed: [(4, 7), (4, 8), (5, 8), (6, 8)]]",
+        "ok: J rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: J rotation 2: 4 distinct cells inside board [observed: [(4, 9), (5, 9), (5, 8), (5, 7)]]",
+        "ok: J rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: J rotation 3: 4 distinct cells inside board [observed: [(6, 9), (6, 8), (5, 8), (4, 8)]]",
+        "ok: J rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: J rotation 4: 4 distinct cells inside board [observed: [(6, 7), (5, 7), (5, 8), (5, 9)]]",
+        "ok: J rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]",
+        "ok: J: original orientation and x origin after 4 rotations [observed: [(6, 7), (5, 7), (5, 8), (5, 9)]]"
+      ],
+      "screenshots": [
+        "F-023_10_I-rot2.png",
+        "F-023_11_I-rot3.png",
+        "F-023_12_I-rot4.png",
+        "F-023_13_T-rot1.png",
+        "F-023_14_T-rot2.png",
+        "F-023_15_T-rot3.png",
+        "F-023_16_T-rot4.png",
+        "F-023_17_O-rot1.png",
+        "F-023_18_O-rot2.png",
+        "F-023_19_O-rot3.png",
+        "F-023_1_Z-rot1.png",
+        "F-023_20_O-rot4.png",
+        "F-023_21_L-rot1.png",
+        "F-023_22_L-rot2.png",
+        "F-023_23_L-rot3.png",
+        "F-023_24_L-rot4.png",
+        "F-023_25_J-rot1.png",
+        "F-023_26_J-rot2.png",
+        "F-023_27_J-rot3.png",
+        "F-023_28_J-rot4.png",
+        "F-023_2_Z-rot2.png",
+        "F-023_3_Z-rot3.png",
+        "F-023_4_Z-rot4.png",
+        "F-023_5_S-rot1.png",
+        "F-023_6_S-rot2.png",
+        "F-023_7_S-rot3.png",
+        "F-023_8_S-rot4.png",
+        "F-023_9_I-rot1.png"
+      ]
+    },
+    "F-024": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:21:23+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: lowest active cell is y=23 [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=0]",
+        "ok: no overlap [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-024_1_before.png",
+        "F-024_2_after.png"
+      ]
+    },
+    "F-025": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:21:32+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: lowest active cell is y=19 [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 16), (5, 17), (5, 18), (5, 19)] bricks=1]",
+        "ok: no overlap [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 16), (5, 17), (5, 18), (5, 19)] bricks=1]"
+      ],
+      "screenshots": [
+        "F-025_1_before.png",
+        "F-025_2_after.png"
+      ]
+    },
+    "F-026": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:21:40+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: piece counted exactly once (12 points, 4 locked cells) [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]"
+      ],
+      "screenshots": [
+        "F-026_1_after.png"
+      ]
+    },
+    "F-027": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:21:49+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: falls step by step to the floor [observed: [17, 18, 19, 20, 21]]",
+        "ok: locks and next piece arrives [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]"
+      ],
+      "screenshots": [
+        "F-027_1_locked.png"
+      ]
+    },
+    "F-028": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:00+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: next piece appears and reserve advances [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]",
+        "ok: T enters the board [observed: [Offset(0.0, 1.0), Offset(0.0, 0.0), Offset(0.0, -1.0), Offset(1.0, 0.0)]]",
+        "ok: Next advances to O [observed: [Offset(1.0, 0.0), Offset(0.0, 0.0), Offset(1.0, -1.0), Offset(0.0, -1.0)]]"
+      ],
+      "screenshots": [
+        "F-028_1_next-before.png",
+        "F-028_2_next-after.png"
+      ]
+    },
+    "F-029": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:09+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=11",
+        "ok: piece locked and animation finished [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=3]",
+        "ok: score=112 [observed: 112]",
+        "ok: lines=1 [observed: 1]",
+        "ok: level=1 [observed: 1]"
+      ],
+      "screenshots": [
+        "F-029_1_before.png",
+        "F-029_2_after.png"
+      ]
+    },
+    "F-030": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:19+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=22",
+        "ok: piece locked and animation finished [observed: status=Running score=312 line=2 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=2]",
+        "ok: score=312 [observed: 312]",
+        "ok: lines=2 [observed: 2]",
+        "ok: level=1 [observed: 1]"
+      ],
+      "screenshots": [
+        "F-030_1_before.png",
+        "F-030_2_after.png"
+      ]
+    },
+    "F-031": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:28+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=33",
+        "ok: piece locked and animation finished [observed: status=Running score=712 line=3 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=1]",
+        "ok: score=712 [observed: 712]",
+        "ok: lines=3 [observed: 3]",
+        "ok: level=1 [observed: 1]"
+      ],
+      "screenshots": [
+        "F-031_1_before.png",
+        "F-031_2_after.png"
+      ]
+    },
+    "F-032": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:37+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=44",
+        "ok: piece locked and animation finished [observed: status=Running score=1512 line=4 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=0]",
+        "ok: score=1512 [observed: 1512]",
+        "ok: lines=4 [observed: 4]",
+        "ok: level=1 [observed: 1]"
+      ],
+      "screenshots": [
+        "F-032_1_before.png",
+        "F-032_2_after.png"
+      ]
+    },
+    "F-033": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:46+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=10",
+        "ok: piece locked and animation finished [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=14]",
+        "ok: score=12 [observed: 12]",
+        "ok: lines=0 [observed: 0]",
+        "ok: level=1 [observed: 1]",
+        "ok: gap at (6,23) preserved [observed: 14]"
+      ],
+      "screenshots": [
+        "F-033_1_before.png",
+        "F-033_2_after.png"
+      ]
+    },
+    "F-034": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:22:55+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 17), (5, 18), (5, 19), (5, 20)] bricks=14",
+        "ok: piece locked and animation finished [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=6]",
+        "ok: score=112 [observed: 112]",
+        "ok: lines=1 [observed: 1]",
+        "ok: level=1 [observed: 1]",
+        "ok: (4,10) moved to (4,11) [observed: [(5, 21), (4, 11), (4, 22), (5, 18), (5, 19), (5, 20)]]",
+        "ok: (4,22) stayed [observed: [(5, 21), (4, 11), (4, 22), (5, 18), (5, 19), (5, 20)]]"
+      ],
+      "screenshots": [
+        "F-034_1_before.png",
+        "F-034_2_after.png"
+      ]
+    },
+    "F-035": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:23:05+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=0",
+        "ok: piece locked and animation finished [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]",
+        "ok: score=12 [observed: 12]",
+        "ok: lines=0 [observed: 0]",
+        "ok: level=1 [observed: 1]"
+      ],
+      "screenshots": [
+        "F-035_1_before.png",
+        "F-035_2_after.png"
+      ]
+    },
+    "F-036": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:23:14+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=19 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=11",
+        "ok: piece locked and animation finished [observed: status=Running score=112 line=20 level=2 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=3]",
+        "ok: score=112 [observed: 112]",
+        "ok: lines=20 [observed: 20]",
+        "ok: level=2 [observed: 2]"
+      ],
+      "screenshots": [
+        "F-036_1_before.png",
+        "F-036_2_after.png"
+      ]
+    },
+    "F-037": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:23:23+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "before: status=Paused score=0 line=39 level=2 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=11",
+        "ok: piece locked and animation finished [observed: status=Running score=112 line=40 level=3 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=3]",
+        "ok: score=112 [observed: 112]",
+        "ok: lines=40 [observed: 40]",
+        "ok: level=3 [observed: 3]"
+      ],
+      "screenshots": [
+        "F-037_1_before.png",
+        "F-037_2_after.png"
+      ]
+    },
+    "F-038": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:23:32+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: 179 lines is level 9 [observed: 9]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: 180 lines is level 10 [observed: status=Running score=112 line=180 level=10 mute=true piece=[(5, 1), (5, 0), (5, -1), (6, 0)] bricks=3]",
+        "ok: 200 lines stays level 10 [observed: 10]"
+      ],
+      "screenshots": [
+        "F-038_1_180.png",
+        "F-038_2_200.png"
+      ]
+    },
+    "F-039": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:23:42+01:00",
+      "observations": [
+        "ok: activity launched",
+        "lines=0 level=1 tick intervals ms: [639, 650, 649, 650, 647, 656, 648, 650, 664, 662, 667]",
+        "lines=20 level=2 tick intervals ms: [650, 668, 664, 668, 681, 667, 651, 683, 666, 650, 684]",
+        "lines=200 level=10 tick intervals ms: [667, 622, 655, 645, 657, 658, 652, 647, 643, 651, 655]",
+        "ok: level 1 median 650+-40 ms [observed: 650]",
+        "FAILED CHECK: level 2 median 595+-40 ms [observed: 667]",
+        "FAILED CHECK: level 10 median 155+-40 ms [observed: 652]"
+      ],
+      "screenshots": [
+        "F-039_1_level10.png"
+      ]
+    },
+    "F-040": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:24:15+01:00",
+      "observations": [
+        "ok: activity launched",
+        "level row nodes: 1@[337,208][345,226], 0@[345,208][353,226]",
+        "ok: both digits of 10 shown with non-zero size inside the screen"
+      ],
+      "screenshots": [
+        "F-040_1_level10.png"
+      ]
+    },
+    "F-041": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:07:11+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: fixture sync: automatic tick observed",
+        "ok: fixture sync: automatic tick observed",
+        "mixer, music stream:  | Muted: false | Muted Internally: false | Min: 0 | Max: 15 | streamVolume:5 | Current: 2 (speaker): 5, 40000000 (default): 5",
+        "ok: move starts a sound [observed: 1]",
+        "ok: rotate starts a sound [observed: 1]",
+        "ok: drop starts a sound [observed: 1]",
+        "ok: line clear starts a sound [observed: 1]"
+      ],
+      "screenshots": []
+    },
+    "F-042": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:24:37+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: mute indicator state on [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 10), (4, 11), (4, 12), (4, 13)] bricks=0]",
+        "ok: fixture sync: automatic tick observed",
+        "sound starts before mute: 1",
+        "ok: no new sound while muted [observed: 0]"
+      ],
+      "screenshots": [
+        "F-042_1_muted.png"
+      ]
+    },
+    "F-043": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:24:48+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: mute switched off [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=0]",
+        "ok: fixture sync: automatic tick observed",
+        "ok: sounds start again [observed: 2]"
+      ],
+      "screenshots": [
+        "F-043_1_unmuted.png"
+      ]
+    },
+    "F-044": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:24:58+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: mute survives reset and new game [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 1), (4, 0), (4, -1), (5, 0)] bricks=0]",
+        "ok: no sound at all while muted [observed: 0]"
+      ],
+      "screenshots": []
+    },
+    "F-045": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:25:10+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: same activity instance returned",
+        "ok: paused while in background [observed: Paused]",
+        "ok: no progress during 3 s in background; board and score kept [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=1]"
+      ],
+      "screenshots": [
+        "F-045_1_home.png",
+        "F-045_2_back.png"
+      ]
+    },
+    "F-046": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:07:25+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: same board, shape and column as before Home [observed: before=status=Running score=36 line=2 level=1 mute=true piece=[(5, 2), (5, 3), (5, 4), (5, 5)] bricks=1 after=status=Running score=36 line=2 level=1 mute=true piece=[(5, 2), (5, 3), (5, 4), (5, 5)] bricks=1]",
+        "ok: continues automatically [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 5), (5, 6), (5, 7), (5, 8)] bricks=1]",
+        "ok: state preserved [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 5), (5, 6), (5, 7), (5, 8)] bricks=1]"
+      ],
+      "screenshots": [
+        "F-046_1_resumed.png"
+      ]
+    },
+    "F-047": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:25:36+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "activity destroyed by Back: true",
+        "same process: true, new activity instance: true",
+        "ok: fixture sync: automatic tick observed",
+        "sound starts before Back: 1",
+        "ok: app works after reopening [observed: status=Running score=0 line=0 level=1 mute=false piece=[(3, 10), (4, 10), (5, 10), (6, 10)] bricks=0]",
+        "FAILED CHECK: sound still plays after reopening [observed: 0]"
+      ],
+      "screenshots": [
+        "F-047_1_reopened.png"
+      ]
+    },
+    "F-048": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:07:38+01:00",
+      "observations": [
+        "ok: activity launched",
+        "waited 3137 ms for GameOver",
+        "ok: GameOver reached within 20 s [observed: status=GameOver score=0 line=0 level=1 mute=true piece=[] bricks=0]",
+        "ok: game inputs do not continue the finished game [observed: status=GameOver score=0 line=0 level=1 mute=true piece=[] bricks=0]"
+      ],
+      "screenshots": [
+        "F-048_1_gameover.png"
+      ]
+    },
+    "F-049": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:07:52+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: precondition: GameOver reached [observed: status=GameOver score=500 line=25 level=2 mute=true piece=[] bricks=0]",
+        "ok: new game running with a piece [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, -2), (0, -1), (0, 0), (0, 1)] bricks=0]",
+        "ok: new piece falls into view [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, 2), (0, 3), (0, 4), (0, 5)] bricks=0]",
+        "ok: clean game: score 0, lines 0, level 1, no old blocks [observed: status=Running score=0 line=0 level=1 mute=true piece=[(0, -2), (0, -1), (0, 0), (0, 1)] bricks=0]"
+      ],
+      "screenshots": [
+        "F-049_1_newgame.png"
+      ]
+    },
+    "F-050": {
+      "verdict": "PASS",
+      "started": "2026-12-04T22:08:10+01:00",
+      "observations": [
+        "ok: activity launched",
+        "device time zone: Europe/Budapest",
+        "clock row glyphs: [2, 2, 5, 9]",
+        "ok: clock row has 4 digit positions [observed: [2, 2, 5, 9]]",
+        "ok: clock matches device time [observed: (22, 59) vs (22, 59)]",
+        "clock row glyphs: [2, 3, 0, 0]",
+        "ok: clock row has 4 digit positions [observed: [2, 3, 0, 0]]",
+        "ok: clock updated within 2 s of the minute change [observed: (23, 0) vs (23, 0)]"
+      ],
+      "screenshots": [
+        "F-050_1_before.png",
+        "F-050_2_after.png"
+      ]
+    },
+    "F-051": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:26:29+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture: Drop pressed while no piece is active yet [observed: status=Running score=0 line=0 level=1 mute=false piece=[] bricks=0]",
+        "busiest Default worker, CPU ticks in 3 s (300 = one fully used core): idle=0, after early Drop=281",
+        "FAILED CHECK: early Drop does not leave a busy loop behind [observed: idle=0 busy=281]"
+      ],
+      "screenshots": [
+        "F-051_1_after.png"
+      ]
+    },
+    "F-052": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:26:46+01:00",
+      "observations": [
+        "ok: activity launched",
+        "game stopped ticking after 4 early Drop presses; cores=4",
+        "FAILED CHECK: game keeps running after repeated early Drop presses"
+      ],
+      "screenshots": [
+        "F-052_1_after.png"
+      ]
+    },
+    "F-053": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:26:58+01:00",
+      "observations": [
+        "ok: activity launched",
+        "FAILED CHECK: a game paused by the player stays paused after returning [observed: Running]"
+      ],
+      "screenshots": [
+        "F-053_1_back.png"
+      ]
+    },
+    "F-054": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:27:08+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "activity recreated: true",
+        "ok: fixture sync: automatic tick observed",
+        "sound starts before rotation: 1",
+        "ok: score and board survive rotation [observed: status=Running score=36 line=2 level=1 mute=false piece=[(4, 16), (4, 17), (4, 18), (4, 19)] bricks=1]",
+        "FAILED CHECK: all 8 control labels fully visible in landscape [observed: 3]",
+        "FAILED CHECK: sound still plays after rotation [observed: 0]"
+      ],
+      "screenshots": [
+        "F-054_1_landscape.png",
+        "F-054_2_portrait.png"
+      ]
+    },
+    "F-055": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:27:25+01:00",
+      "observations": [
+        "ok: activity launched",
+        "round 22 stuck: status=LineClearing score=0 line=0 level=1 mute=true piece=[] bricks=15",
+        "rounds attempted: 25",
+        "FAILED CHECK: holding an arrow during line clearing never freezes the game in the animation state [observed: 22]"
+      ],
+      "screenshots": [
+        "F-055_1_after.png"
+      ]
+    },
+    "F-056": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:29:11+01:00",
+      "observations": [
+        "ok: activity launched",
+        "ok: fixture sync: automatic tick observed",
+        "ok: line clearing animation started [observed: status=LineClearing score=0 line=0 level=1 mute=true piece=[] bricks=15]",
+        "2 s after Home: status=Running score=112 line=1 level=1 mute=true piece=[(5, 3), (5, 2), (5, 1), (6, 2)] bricks=3",
+        "5 s after Home: status=Running score=112 line=1 level=1 mute=true piece=[(5, 7), (5, 6), (5, 5), (6, 6)] bricks=3",
+        "FAILED CHECK: game is paused when the app goes to background during line clearing [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 7), (5, 6), (5, 5), (6, 6)] bricks=3]"
+      ],
+      "screenshots": [
+        "F-056_1_home.png"
+      ]
+    },
+    "F-057": {
+      "verdict": "FAIL",
+      "started": "2026-12-04T21:29:24+01:00",
+      "observations": [
+        "ok: activity launched",
+        "lost updates: 199 of 200 (direct ViewModel dispatch, not a touch input)",
+        "FAILED CHECK: both back-to-back actions are applied [observed: 199]"
+      ],
+      "screenshots": []
+    }
+  },
+  "environment": {
+    "device": "Android SDK built for x86_64",
+    "android": "15",
+    "api": "35",
+    "screen": "Physical size: 480x960",
+    "density": "Physical density: 160",
+    "installed_apk_sha256": "9035f72ab68d2f3ee5300ca36898fdc810494a42087fa60f52b463666254faf5",
+    "executor": "automated instrumented run (AndroidJUnitRunner), prepared with AI assistance"
+  }
+}

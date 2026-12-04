@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: lowest active cell is y=19 [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 16), (5, 17), (5, 18), (5, 19)] bricks=1]
+ok: no overlap [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 16), (5, 17), (5, 18), (5, 19)] bricks=1]

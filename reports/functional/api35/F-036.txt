@@ -1,0 +1,8 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+before: status=Paused score=0 line=19 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=11
+ok: piece locked and animation finished [observed: status=Running score=112 line=20 level=2 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=3]
+ok: score=112 [observed: 112]
+ok: lines=20 [observed: 20]
+ok: level=2 [observed: 2]

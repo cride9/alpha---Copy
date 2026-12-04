@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: fixture sync: automatic tick observed
+ok: one cell move by (-1,0), shape unchanged [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 7), (4, 8), (4, 9), (4, 10)] bricks=0]

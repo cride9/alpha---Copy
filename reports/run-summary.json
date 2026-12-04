@@ -1,5 +1,6 @@
 {
-  "collected_at_utc": "2026-10-09T17:07:38.478492+00:00",
+  "collected_at_utc": "2026-11-01T17:00:57.974920+00:00",
+  "run_date": "2026-11-01",
   "upstream_commit": "234416c455cd0b5524b7f2a7e91aaa9f6206457a",
   "junit": {
     "tests": 87,
@@ -11,47 +12,56 @@
     {
       "name": "com.jetgame.tetris.ExampleUnitTest",
       "tests": 1,
-      "timestamp_utc": "2026-10-09T16:45:28"
+      "timestamp_utc": "2026-11-01T16:57:49",
+      "duration_seconds": 0.002
     },
     {
       "name": "com.jetgame.tetris.logic.BrickTest",
       "tests": 5,
-      "timestamp_utc": "2026-10-09T16:45:28"
+      "timestamp_utc": "2026-11-01T16:57:49",
+      "duration_seconds": 0.032
     },
     {
       "name": "com.jetgame.tetris.logic.GameActionIntegrationTest",
       "tests": 13,
-      "timestamp_utc": "2026-10-09T16:45:28"
+      "timestamp_utc": "2026-11-01T16:57:49",
+      "duration_seconds": 0.636
     },
     {
       "name": "com.jetgame.tetris.logic.LineClearingIntegrationTest",
       "tests": 9,
-      "timestamp_utc": "2026-10-09T16:45:29"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.002
     },
     {
       "name": "com.jetgame.tetris.logic.ScoreTest",
       "tests": 5,
-      "timestamp_utc": "2026-10-09T16:45:29"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.001
     },
     {
       "name": "com.jetgame.tetris.logic.ShapeContractTest",
       "tests": 28,
-      "timestamp_utc": "2026-10-09T16:45:29"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.004
     },
     {
       "name": "com.jetgame.tetris.logic.SpiritTest",
       "tests": 11,
-      "timestamp_utc": "2026-10-09T16:45:28"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.003
     },
     {
       "name": "com.jetgame.tetris.logic.ViewStateLevelTest",
       "tests": 11,
-      "timestamp_utc": "2026-10-09T16:45:29"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.001
     },
     {
       "name": "com.jetgame.tetris.logic.ViewStateTest",
       "tests": 4,
-      "timestamp_utc": "2026-10-09T16:45:29"
+      "timestamp_utc": "2026-11-01T16:57:50",
+      "duration_seconds": 0.0
     }
   ],
   "lint": {
@@ -70,6 +80,7 @@
   },
   "detekt": {
     "total": 101,
+    "exit_code": 2,
     "rules": {
       "LongMethod": 4,
       "CyclomaticComplexMethod": 1,
@@ -85,15 +96,38 @@
       "ImplicitDefaultLocale": 1
     }
   },
+  "calibration": {
+    "positive_findings": 2,
+    "positive_exit_code": 2,
+    "negative_findings": 0,
+    "negative_exit_code": 0
+  },
+  "build": {
+    "status": "SUCCESS",
+    "executed_tasks": 40,
+    "elapsed_seconds_from_log": 49,
+    "log": "reports/environment/gradle-verification-20261101.log",
+    "forced_task_execution": true
+  },
+  "source_verification": {
+    "main_files": 42,
+    "all_main_files_match_upstream": true
+  },
   "manual_android": {
     "ledger": "docs/Compose_Tetris_Funkcionalis_Jegyzokonyv.md",
     "recorded_statuses": {
       "NOT RUN": 50
     },
-    "note": "Counts from the manually maintained ledger; not verified by this script."
+    "connected_devices": 0,
+    "note": "Manual ledger statuses; JUnit results do not count as Android UI executions.",
+    "status_reason_hu": "A csapatnak nincs Androidos telefonja; a telefonos tesztek még nem futottak le.",
+    "phase": "M3 planned execution after device/emulator setup",
+    "planned_cases": 50
   },
   "apk": {
-    "path": "software/compose-tetris/app/build/outputs/apk/debug/app-debug.apk",
-    "sha256": "297f5c20cbff2a50392106642d6a79bba883202d9e262fc68f7507c85c93d2ee"
-  }
+    "sha256": "9035f72ab68d2f3ee5300ca36898fdc810494a42087fa60f52b463666254faf5",
+    "variant": "debug",
+    "tracked_in_gitlab": false
+  },
+  "source_location_policy": "Application source stays in GitHub/local checkout; GitLab stores Markdown and result artifacts."
 }

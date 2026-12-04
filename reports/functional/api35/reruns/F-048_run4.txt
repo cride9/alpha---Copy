@@ -1,0 +1,5 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+waited 20010 ms for GameOver
+ok: game inputs do not continue the finished game [observed: status=ScreenClearing score=0 line=0 level=1 mute=true piece=[] bricks=0]
+FAILED CHECK: GameOver reached within 20 s [observed: status=ScreenClearing score=0 line=0 level=1 mute=true piece=[] bricks=0]

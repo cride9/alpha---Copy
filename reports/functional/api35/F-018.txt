@@ -1,0 +1,15 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: T rotation 1: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (5, 7)]]
+ok: T rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 2: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (4, 8)]]
+ok: T rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 3: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (5, 9)]]
+ok: T rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 4: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]
+ok: T rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: T: original orientation and x origin after 4 rotations [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]

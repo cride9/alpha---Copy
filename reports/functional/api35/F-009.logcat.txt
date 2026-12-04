@@ -1,0 +1,7 @@
+--------- beginning of main
+12-04 21:18:52.080 I/TestRunner( 6754): run started: 1 tests
+12-04 21:18:52.084 I/TestRunner( 6754): started: f009(com.jetgame.tetris.FunctionalTest)
+12-04 21:18:59.057 I/TestRunner( 6754): finished: f009(com.jetgame.tetris.FunctionalTest)
+12-04 21:18:59.584 I/TestRunner( 6754): run finished: 1 tests, 0 failed, 0 ignored
+--------- beginning of system
+12-04 21:18:59.600 E/ActivityManager(  575): Unable to freeze binder for 6754: -11

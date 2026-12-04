@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: returns to welcome state [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]
+ok: empty board, score 0, lines 0, level 1 [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]

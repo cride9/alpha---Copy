@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: precondition: GameOver reached [observed: status=GameOver score=500 line=25 level=2 mute=true piece=[] bricks=0]
+ok: new game running with a piece [observed: status=Running score=0 line=0 level=1 mute=true piece=[(10, -1), (9, -1), (10, -2), (9, -2)] bricks=0]
+ok: new piece falls into view [observed: status=Running score=0 line=0 level=1 mute=true piece=[(10, 3), (9, 3), (10, 2), (9, 2)] bricks=0]
+ok: clean game: score 0, lines 0, level 1, no old blocks [observed: status=Running score=0 line=0 level=1 mute=true piece=[(10, -1), (9, -1), (10, -2), (9, -2)] bricks=0]

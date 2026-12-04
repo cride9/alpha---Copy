@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: next piece appears and reserve advances [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]
+ok: T enters the board [observed: [Offset(0.0, 1.0), Offset(0.0, 0.0), Offset(0.0, -1.0), Offset(1.0, 0.0)]]
+ok: Next advances to O [observed: [Offset(1.0, 0.0), Offset(0.0, 0.0), Offset(1.0, -1.0), Offset(0.0, -1.0)]]

@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "F-058": {
+      "verdict": "PASS",
+      "started": "2026-12-04T21:31:29+01:00",
+      "observations": [
+        "ok: activity launched"
+      ],
+      "screenshots": [
+        "F-058_1_appearance.png"
+      ]
+    }
+  },
+  "environment": {
+    "device": "Android SDK built for x86_64",
+    "android": "15",
+    "api": "35",
+    "screen": "Physical size: 480x960",
+    "density": "Physical density: 160",
+    "installed_apk_sha256": "9035f72ab68d2f3ee5300ca36898fdc810494a42087fa60f52b463666254faf5",
+    "executor": "automated instrumented run (AndroidJUnitRunner), prepared with AI assistance"
+  }
+}

@@ -4,7 +4,7 @@ A [tesztterv](Compose_Tetris_Tesztterv.md) mellett használható tesztötletek, 
 
 ## MI-használati nyilatkozat
 
-Ez a változat **ChatGPT közreműködésével kitöltött tervezet**. A kiinduló sablon szerkezete, dokumentumazonosítója, csapattagjai és GitLab-azonosítói a csapattól kapott dokumentumból származnak. A kitöltött szakmai szövegek, a munkamegosztási javaslat, a becslések, az A. melléklet tesztötletei és a B. melléklet issue-szövege MI segítségével készültek, a mellékelt forráskód figyelembevételével. A javított tesztterv fejezetei és sorrendje a felhasználó által utólag megadott hivatalos Test Plan mintát követik; a hozzáadott projektadatok és becslések továbbra is felülvizsgálandó javaslatok. Csapat általi ellenőrzésük és elfogadásuk még szükséges.
+A dokumentáció **ChatGPT közreműködésével készült**. Az alábbi nyilatkozat az eredeti tesztterv összeállításának előzményeit őrzi; az aktuális M2-állapotot a köztes riport tartalmazza. A kiinduló sablon szerkezete, dokumentumazonosítója, csapattagjai és GitLab-azonosítói a csapattól kapott dokumentumból származnak. A kitöltött szakmai szövegek, a munkamegosztási javaslat, a becslések, az A. melléklet tesztötletei és a B. melléklet issue-szövege MI segítségével készültek, a mellékelt forráskód figyelembevételével. A javított tesztterv fejezetei és sorrendje a felhasználó által utólag megadott hivatalos Test Plan mintát követik; a hozzáadott projektadatok és becslések továbbra is felülvizsgálandó javaslatok. Csapat általi ellenőrzésük és elfogadásuk még szükséges.
 
 **Felhasznált kérés:** „Kb-re töltsd ki a doksit:” – ezt a felhasználó a tesztterv értékelési szempontjaival és kritikus elemeivel egészítette ki. Bemenetként a `Pasted text(10).txt` forráskivonat és a `Pasted text (2).txt` teszttervsablon szerepelt. A kérés célja a sablon hozzávetőleges, projekthez igazított kitöltése volt. A teljes, szó szerinti értékelési szöveget a C. melléklet tartalmazza.
 
@@ -73,23 +73,23 @@ Az alábbiak **tervezett esetek**, nem végrehajtási eredmények. A részletes 
 
 ## B. melléklet – GitLab-issue-ba bemásolható tartalom
 
-**Az eredeti issue már létezik: [#1 tesztterv](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1). Az alábbi a korábbi tervezési minta; az új M2 issue-szövegek a [GitLab-átadásban](Compose_Tetris_GitLab_Teendok.md) szerepelnek.** A ráfordítás dokumentumba írása önmagában nem helyettesíti az issue-ban kért becslést.
+**Az eredeti issue már létezik: [#1 tesztterv](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/1). Az alábbi a korábbi tervezési minta; az új M2 issue-szövegek a GitLab-átadásban (helyi, a GitLabra nem feltöltött anyag) szerepelnek.** A ráfordítás dokumentumba írása önmagában nem helyettesíti az issue-ban kért becslést.
 
 **Cím:** Compose Tetris tesztterv elkészítése és felülvizsgálata
 
-**Mérföldkő:** 1. – Tervezési fázis (előkészítés)  
-**Javasolt felelős:** Komáromi Norbert László (`@h265679`)  
-**Közreműködők:** a teljes csapat  
-**Becsült ráfordítás:** **18 személyóra összesen**  
-**Javasolt címkék:** `documentation`, `test-plan`, `estimate::18h`  
-**Belső határidő:** 2026-09-27.  
+**Mérföldkő:** 1. – Tervezési fázis (előkészítés)
+**Javasolt felelős:** Komáromi Norbert László (`@h265679`)
+**Közreműködők:** a teljes csapat
+**Becsült ráfordítás:** **18 személyóra összesen**
+**Javasolt címkék:** `documentation`, `test-plan`, `estimate::18h`
+**Belső határidő:** 2026-09-27.
 **A hétfői csoport nyilvános menetrend szerinti M1-határideje:** 2026-09-27. 08:00; a korábbi szeptember 28-i dátum javítva. A tényleges leadást és CooSpace-közlést a csapat igazolja.
 
 **Feladat:** Az ALPHA-TETRIS-IN1091LA8 azonosítójú tesztterv véglegesítése a megadott értékelési szempontok szerint. A választott feladatok statikus kódelemzés és funkcionális tesztelés. A terv tartalmazza a célokat, a hatókört, a kockázatokat és kezelésüket, az ütemezést, a felelősségeket, a teszttermékeket, valamint a típusonkénti be- és kilépési feltételeket.
 
 **A 18 óra bontása:** követelmények és forrás áttekintése 3 óra; tartalmi kidolgozás 9 óra; csapatfelülvizsgálat és javítás 4,5 óra; véglegesítés és GitLab-dokumentálás 1,5 óra. A korábban elvégzett munkát is a valós ráfordítással kell elszámolni; ez tervezett keret.
 
-**Elfogadási feltételek:**
+**Az eredeti M1 issue-vázlat elfogadási feltételei (archív tervezési segédlet):**
 
 - [ ] A dokumentumazonosító, cím, dátum, készítők és jóváhagyásra kijelölt személy szerepel.
 - [ ] A két teszttípus és a tesztelés célja egyértelmű.
@@ -158,3 +158,17 @@ A ráfordítási javaslat a felhasználó „írj be kb órákat majd megnézzü
 **A feldolgozás felhasználói kérései (rövid részletek):** „Ezeket nagyon dolgozd fel és a jelenlegi 2 md file-lal és ezekkel fogunk tovább dolgozni”; „csináld meg lol”; „a teszttervünk alapján”; „hétfőn van gyak (október 12) írj be kb órákat majd megnézzük”; „ne pusholj […] ne is commitolj”. A teljes oktatói kiírás és az eredeti tesztplan-minta külön forrás, nem MI-utasítás.
 
 Az új dokumentumok emberi felülvizsgálata és elfogadása a beadás előtt szükséges. Az üres jegyzőkönyv és előkészített issue-szöveg nem végrehajtási vagy GitLab-létezési bizonyíték.
+
+
+## 2026.11.01-i MI-közreműködés és tényleges futtatás
+
+A felhasználó kérte: „a riportokat töltsd ki, a lefutott tesztekkel”, továbbá a féléves menetrend követését, a GitHub-forrás és a GitLab dokumentáció/eredmények elkülönítését. Ennek alapján a meglévő helyi tesztprojektben 87 JUnit-futás, Lint és debug build, továbbá Detekt és kontrollminta futott újra; a nyers eredmények a `reports/` alatt szerepelnek. A dokumentáció a tényleges kimenetekből készült, nem az MI által feltételezett eredményekből. Androidos végrehajtásra nem volt csatlakoztatott eszköz. A régi nyilatkozat az eredeti tervezési változatra vonatkozik; az új futások és a technikai ellenőrzés nem helyettesítik a csapattársi review-t.
+
+
+## Az M2 beszámoló véglegesítéséhez kapott pontosítás
+
+A telefonos tesztelés állapotát az M3-ra ütemezett végrehajtás leírásával pontosítottuk. A köztes riport a ténylegesen lefutott 87 automatizált tesztet, a statikus eredményeket és a következő szakasz tervét tartalmazza; telefonos PASS-eredmény nem keletkezett.
+
+## 2026.12.04-i MI-közreműködés (M3)
+
+Eszköz: Claude Code. A felhasználó kérése: a hiányzó M3 anyagok befejezése, majd „nekünk csak doksik kellenek”. Az MI: elolvasta a nyilvános kurzuskövetelményeket; instrumentált funkcionális tesztkódot és futtatót írt; az emulátorokon lefuttatta; a JUnit- és Lint-futást megismételte; kódáttekintést végzett független MI-ügynökökkel és cáfoló ellenőrzéssel; elkészítette a jegyzőkönyvet, a hibajegyzéket, a súlyos szabálysértések elemzését és a végső riportot. A termékkódot nem javította. Személyes munkaórát, megbeszélési emlékeztetőt, csapattársi vagy oktatói jóváhagyást nem állított elő. A csapat felülvizsgálata szükséges.

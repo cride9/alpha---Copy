@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: same board, shape and column as before Home [observed: before=status=Running score=36 line=2 level=1 mute=true piece=[(5, 2), (5, 3), (5, 4), (5, 5)] bricks=1 after=status=Running score=36 line=2 level=1 mute=true piece=[(5, 2), (5, 3), (5, 4), (5, 5)] bricks=1]
+ok: continues automatically [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 5), (5, 6), (5, 7), (5, 8)] bricks=1]
+ok: state preserved [observed: status=Running score=36 line=2 level=1 mute=true piece=[(5, 5), (5, 6), (5, 7), (5, 8)] bricks=1]

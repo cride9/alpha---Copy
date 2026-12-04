@@ -1,0 +1,9 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+ok: fixture sync: automatic tick observed
+activity destroyed by Back: true
+same process: true, new activity instance: true
+ok: fixture sync: automatic tick observed
+sound starts before Back: 1
+ok: app works after reopening [observed: status=Running score=0 line=0 level=1 mute=false piece=[(3, 10), (4, 10), (5, 10), (6, 10)] bricks=0]
+FAILED CHECK: sound still plays after reopening [observed: 0]

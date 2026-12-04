@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: 179 lines is level 9 [observed: 9]
+ok: fixture sync: automatic tick observed
+ok: 180 lines is level 10 [observed: status=Running score=112 line=180 level=10 mute=true piece=[(5, 1), (5, 0), (5, -1), (6, 0)] bricks=3]
+ok: 200 lines stays level 10 [observed: 10]

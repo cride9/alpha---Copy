@@ -1,0 +1,41 @@
+INSTRUMENTATION_STATUS: class=com.jetgame.tetris.FunctionalTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.jetgame.tetris.FunctionalTest:
+INSTRUMENTATION_STATUS: test=f054
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.jetgame.tetris.FunctionalTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: F-054: all 8 control labels fully visible in landscape [observed: 3]; sound still plays after rotation [observed: 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f054(FunctionalTest.kt:935)
+
+INSTRUMENTATION_STATUS: stream=
+Error in f054(com.jetgame.tetris.FunctionalTest):
+java.lang.AssertionError: F-054: all 8 control labels fully visible in landscape [observed: 3]; sound still plays after rotation [observed: 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f054(FunctionalTest.kt:935)
+
+INSTRUMENTATION_STATUS: test=f054
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 15.481
+There was 1 failure:
+1) f054(com.jetgame.tetris.FunctionalTest)
+java.lang.AssertionError: F-054: all 8 control labels fully visible in landscape [observed: 3]; sound still plays after rotation [observed: 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f054(FunctionalTest.kt:935)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

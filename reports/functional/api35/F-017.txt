@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: I turns horizontal with 4 cells inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 8), (5, 8), (6, 8), (7, 8)] bricks=0]

@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: mute survives reset and new game [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 1), (4, 0), (4, -1), (5, 0)] bricks=0]
+ok: no sound at all while muted [observed: 0]

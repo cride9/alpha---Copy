@@ -1,0 +1,5 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+round 22 stuck: status=LineClearing score=0 line=0 level=1 mute=true piece=[] bricks=15
+rounds attempted: 25
+FAILED CHECK: holding an arrow during line clearing never freezes the game in the animation state [observed: 22]

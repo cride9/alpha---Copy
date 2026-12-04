@@ -1,0 +1,10 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: fixture sync: automatic tick observed
+ok: fixture sync: automatic tick observed
+mixer, music stream:  | Muted: false | Muted Internally: false | Min: 0 | Max: 15 | streamVolume:5 | Current: 2 (speaker): 5, 40000000 (default): 5
+ok: move starts a sound [observed: 1]
+ok: rotate starts a sound [observed: 1]
+ok: drop starts a sound [observed: 1]
+ok: line clear starts a sound [observed: 1]

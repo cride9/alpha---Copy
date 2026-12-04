@@ -1,0 +1,11 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: control ◀ visible
+ok: control ▶ visible
+ok: control ▲ visible
+ok: control ▼ visible
+ok: control ROTATE visible
+ok: control SOUNDS visible
+ok: control PAUSE/RESUME visible
+ok: control START/RESET visible
+ok: welcome state [observed: status=Onboard score=0 line=0 level=1 mute=false piece=[] bricks=0]

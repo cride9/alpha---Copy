@@ -1,5 +1,7 @@
 # Compose Tetris – Git és GitLab átadás
 
+> **Archív (2026.10.09.) dokumentum.** Az akkori állapotot rögzíti; az aktuális eredmények a [végső riportban](Compose_Tetris_Vegso_Riport.md) vannak.
+
 **Azonosító:** ALPHA-TETRIS-GL-002 · **Verzió:** 1.0 · **Dátum:** 2026-10-09
 
 ## Mi történt és mi nem?

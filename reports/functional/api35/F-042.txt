@@ -1,0 +1,7 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: mute indicator state on [observed: status=Running score=0 line=0 level=1 mute=true piece=[(4, 10), (4, 11), (4, 12), (4, 13)] bricks=0]
+ok: fixture sync: automatic tick observed
+sound starts before mute: 1
+ok: no new sound while muted [observed: 0]

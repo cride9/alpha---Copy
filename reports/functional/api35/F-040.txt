@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+level row nodes: 1@[337,208][345,226], 0@[345,208][353,226]
+ok: both digits of 10 shown with non-zero size inside the screen

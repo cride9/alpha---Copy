@@ -1,42 +1,49 @@
-# Compose Tetris – Egység- és integrációs tesztek
+# Compose Tetris – Egység- és integrációs tesztriport
 
-**Azonosító:** ALPHA-TETRIS-UT-002 · **Verzió:** 1.0 · **Dátum:** 2026-10-09
+**Azonosító:** ALPHA-TETRIS-UT-002 · **Verzió:** 1.2 · **Dátum:** 2026.12.04.
+**Kapcsolódó feladat:** [#7 – Kiegészítő JUnit-csomag](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/7).
+**Tesztelt upstream:** [`234416c455cd0b5524b7f2a7e91aaa9f6206457a`](https://github.com/vitaviva/compose-tetris/tree/234416c455cd0b5524b7f2a7e91aaa9f6206457a).
 
-## Hatókör és eredmény
+## Vezető eredmény
 
-A meglévő játéklogikát vizsgáló JUnit 4 tesztek az [app tesztkönyvtárában](../software/compose-tetris/app/src/test/java/com/jetgame/tetris/logic/) találhatók. A program játékszabályait nem módosítottuk. **87 futás, 87 sikeres, 0 sikertelen, 0 kihagyott.** Ebből 86 projektellenőrzés, 1 az eredeti `ExampleUnitTest` (2+2) infrastruktúrapróba.
+**2026.11.01-jén mind a 87 tesztfutás sikeres: 0 failure, 0 error, 0 skipped.** A Gradle-feladatokat újrafuttatásra kényszerítve hajtottuk végre; a buildnapló 40 végrehajtott feladatot és 49 másodperces sikeres buildet rögzít. A JUnit-futások kezdő időpontjai UTC szerint 2026-11-01T16:57:49 és 2026-11-01T16:57:50; a suite-idők összege 0.681 másodperc. Ezek gépidők, nem személyórák.
 
-| Osztály | Futások | Mit ellenőriz? |
-|---|---:|---|
-| SpiritTest | 11 | Mozgatás, forgatás, pályahatár, ütközés, üres alakzat, hét alakzatot tartalmazó tartalék |
-| ShapeContractTest | 28 | Mind a hét alakzat 4 egyedi cellája, négy forgatás, érvényes orientáció, Brick-konverzió |
-| BrickTest | 5 | Téglalap, üres tartomány, eltolás, alakzatkonverzió |
-| ScoreTest | 5 | 0–4 törölt sor pontértékei: 0/100/300/700/1500 |
-| ViewStateLevelTest | 11 | 0, 19, 20, 21, 39, 40, 179, 180, 199, 200, 999 sor |
-| ViewStateTest | 4 | Kezdeti állapot, tartalék, következő elem, állapotjelzők |
-| LineClearingIntegrationTest | 9 | A valódi ViewModel sortörlése: 0–4 sor, egymástól távoli sorok, felette/alatta maradó elemek |
-| GameActionIntegrationTest | 13 | Indítás, szünet/folytatás, némítás, mozgatás, forgatás, ejtés, tick, lerakás, sortörlés, game-over/reset |
-| ExampleUnitTest | 1 | Eredeti infrastruktúraellenőrzés |
-| **Összesen** | **87** | **64 egység + 22 integráció + 1 infrastruktúra** |
+Minden futás neve, paramétere, eredménye és időtartama a **[87 kitöltött teszteredményt tartalmazó mellékletben](../reports/unit/test-cases.md)** szerepel. A nyers bizonyíték a [JUnit XML](../reports/unit/xml/), a [HTML jelentés](../reports/unit/html/index.html), a [buildnapló](../reports/environment/gradle-verification-20261101.log) és a [gépileg összesített eredmény](../reports/run-summary.json).
 
-A parametrizált sorok külön futások, nem 87 külön tesztmetódus. A szint 10-es korlátja és a 12 pontos lerakási bónusz a forrásból származó, még csapat által elfogadandó tesztbázis. A README-ben megadott 100/300/700/1500 sortörlési pontok ettől elkülönülnek.
+## Eredmények osztályonként
 
-## Fixture, technika és korlátok
+| Osztály | Futás | PASS | FAIL / ERROR / SKIP | Ellenőrzési terület |
+|---|---:|---:|---|---|
+| ExampleUnitTest | 1 | 1 | 0 / 0 / 0 | Eredeti infrastruktúrapróba (2+2) |
+| BrickTest | 5 | 5 | 0 / 0 / 0 | Téglalap, üres tartomány, eltolás, alakzatkonverzió |
+| GameActionIntegrationTest | 13 | 13 | 0 / 0 / 0 | Reset, pause/resume, némításállapot, mozgás, forgatás, drop, tick, rögzítés, sortörlés |
+| LineClearingIntegrationTest | 9 | 9 | 0 / 0 / 0 | 0–4 teljes sor és egymástól távoli sorok törlése; maradó cellák eltolása |
+| ScoreTest | 5 | 5 | 0 / 0 / 0 | 0–4 sorhoz 0/100/300/700/1500 pont |
+| ShapeContractTest | 28 | 28 | 0 / 0 / 0 | Hét alakzat, négy külön cella, négy forgatás, orientációk és Brick-konverzió |
+| SpiritTest | 11 | 11 | 0 / 0 / 0 | Geometria, pályaszél, ütközés, üres alakzat és tartalék |
+| ViewStateLevelTest | 11 | 11 | 0 / 0 / 0 | 0/19/20/21/39/40/179/180/199/200/999 soros szinthatárok |
+| ViewStateTest | 4 | 4 | 0 / 0 / 0 | Kezdeti állapot, tartalék, következő elem és állapotjelzők |
+| **Összesen** | **87** | **87** | **0 / 0 / 0** | **64 egység + 22 integráció + 1 infrastruktúra** |
 
-A tiszta logikai tesztek előkészített koordinátalistákat használnak. A ViewModel-tesztek a valódi `dispatch` és `updateBricks` végrehajtását ellenőrzik; a privát állapothoz és sortörlő metódushoz reflectiont használnak, hogy a termékkód változatlan maradjon. Egy belső átnevezés ezért a tesztsegéd módosítását igényli. Az alakzattartalék ellenőrzése nem statisztikai egyenletességmérés.
+## Tesztadatok, módszer és értékelés
 
-Az integrációs tesztek a Main dispatchert tesztdispatcherre cserélik, majd visszaállítják; a valódi Default dispatcher eredményére legfeljebb 5 másodpercet várnak. A teszt végén a ViewModel coroutine scope-ját leállítják. A sound fixture némított, az Android stubok `returnDefaultValues` beállítással futnak. **A hang, UI, Android-életciklus és emulátor sebessége ezzel nem igazolt.**
+A logikai tesztek előkészített koordinátalistákat és parametrizált alakzat-/szintadatokat használnak. A hét alakzat négy-négy szerződésellenőrzése 28 külön futás. A ViewModel-integráció a valódi `dispatch` és `updateBricks` útjait ellenőrzi; a privát állapot előkészítéséhez reflectiont alkalmaz. A coroutine Main dispatcherét tesztdispatcher helyettesíti, a valódi Default dispatcher állapotára legfeljebb 5 másodpercet vár a segéd. A teszt lezárja a ViewModel scope-ját és visszaállítja a Main dispatchert.
 
-Az első futás egy hibás tesztassertiont talált: a forgatásból kapott -0.0 és +0.0 az Offset bit szerinti egyenlőségében különbözött. Az ellenőrzést koordinátánként, numerikusan javítottuk; a játék forrását nem változtattuk emiatt. A megőrzött végső nyers eredmény a javított csomag sikeres futása.
+Az új futás nem jelzett termékhibát a tesztelt állításokban. A korábbi fejlesztéskor javított -0.0/+0.0 assertion tesztkódhiba volt; nem alkalmazáshibaként számoljuk el. A fő alkalmazáskód 42 manifestált fájlja egyezik a rögzített GitHub-verzióval. A saját tesztforrásokat és a tesztkonfigurációt a [hash-manifest](../reports/unit/test-source-manifest.json) azonosítja.
 
-## Futtatás és bizonyíték
+## Korlátok és reprodukálás
 
-Szükséges: JDK 17, Android SDK platform 32 és build-tools 30.0.3; a projekt wrapperje Gradle 7.3-rc-1, Kotlin 1.6.10, AGP 7.1.2, Compose 1.1.1. JUnit 4.13.2 és kotlinx-coroutines-test 1.6.0 rögzített tesztfüggőség.
+A forrás a GitHub-projektben és a helyi munkapéldányban marad; a GitLabon a dokumentáció és a futási eredmények szerepelnek. A saját JUnit-csomag helyi kiegészítés, nem az upstream eredeti tesztcsomagja. Függőségei JUnit 4.13.2 és kotlinx-coroutines-test 1.6.0; `unitTests.returnDefaultValues = true`. A [környezeti riport](Compose_Tetris_Kornyezet.md) tartalmazza a pontos eszközverziókat.
 
 ```powershell
-$env:JAVA_HOME = 'a JDK 17 mappája'
-$env:ANDROID_HOME = 'az Android SDK mappája'
-.\software\compose-tetris\gradlew.bat --project-dir software\compose-tetris :app:testDebugUnitTest :app:lintDebug :app:assembleDebug --no-daemon --console=plain
+# A saját tesztekkel kiegészített Compose Tetris munkapéldányból:
+.\gradlew.bat :app:testDebugUnitTest :app:lintDebug :app:assembleDebug --no-daemon --console=plain --rerun-tasks --max-workers=2
 ```
 
-Az összegyűjtött [JUnit XML](../reports/unit/xml/), [HTML eredmény](../reports/unit/html/index.html), [gépileg összesített eredmény](../reports/run-summary.json) és [buildnapló](../reports/environment/gradle-verification.log) együtt igazolja a futást. A [Verify-Mk2.ps1](../tools/Verify-Mk2.ps1) a Detektet és az eredménymentést is indítja. Nem számol coverage-et, és nem hoz létre Git-commitot vagy GitLab-bejegyzést.
+A némított sound fixture és az Android stubok miatt a hang, UI, Activity-lifecycle és emulátorsebesség nem igazolt. A 12 pontos lerakási bónusz és a 10-es szintkorlát forrásból származtatott logikai tesztbázis. A 2026.11.01-i lefedettségmérés a [köztes riport 4.5. fejezetében](Compose_Tetris_Koztes_Riport.md) szerepel; a 100%-os sikerarány nem 100%-os lefedettség. A futások nem helyettesítik az F-001…F-050 Androidos eseteinek végrehajtását. A következő szakaszban a csapattársi kódreview és a változtatások utáni regressziós futtatás folytatja az ellenőrzést.
+
+## 2026.12.04-i regressziós ismétlés
+
+`:app:testDebugUnitTest` és `:app:lintDebug --rerun-tasks`: sikeres, **87/87 PASS**, 0 failure/error/skipped. [XML-ek](../reports/regression-20261204/), [napló](../reports/environment/gradle-verification-20261204.log).
+
+A tesztforrások másolata: [reports/unit/source](../reports/unit/source/). 1.2 (2026.12.04.): regressziós ismétlés, lefedettségi hivatkozás.

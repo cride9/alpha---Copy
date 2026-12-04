@@ -1,46 +1,54 @@
-# Compose Tetris – Dokumentumfelülvizsgálati jegyzőkönyv
+# Compose Tetris – Technikai dokumentumellenőrzési jegyzőkönyv
 
-**Azonosító:** ALPHA-TETRIS-REV-002 · **Verzió:** 1.0-tervezet · **Dátum:** 2026-10-09
+**Azonosító:** ALPHA-TETRIS-REV-002 · **Verzió:** 1.5 · **Dátum:** 2026.12.04.
+**Hatókör:** M2 köztes riport és a hozzá kapcsolódó mérési dokumentumok.
+**Módszer:** MI-segédlettel végzett szerkesztői és gépi következetesség-ellenőrzés.
+**Kapcsolódó feladat:** [#9 – Dokumentumreview](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/9).
 
-**Állapot:** ellenőrzőlista előkészítve; emberi review még nem dokumentált. Mintaalap: [dokumentumfelülvizsgálati gyakorlat](https://okt.inf.szte.hu/tesztalap/gyakorlat/docrev/).
+*Az alábbi táblázat M2-állapot; a hivatkozott jegyzőkönyv fájl 2026.12.04. óta az M3 eredményeket tartalmazza.*
 
-## Review adatai
+## Elvégzett ellenőrzések
 
-| Adat | Kitöltés |
+| Ellenőrzési terület | Megállapítás | Bizonyíték |
+|---|---|---|
+| Verzióazonosítás | A vizsgált upstream SHA rögzített; a tesztelt másolat 42 main fájlja egyezik. | [Forrásmanifest](../reports/environment/source-manifest.json) |
+| JUnit-eredmények | Kilenc suite, 87 testcase; 87 PASS, 0 failure/error/skipped. Az esetszintű melléklet az XML-ekből készült. | [87 eredmény](../reports/unit/test-cases.md), [XML-ek](../reports/unit/xml/) |
+| Buildbizonyíték | November 1-jei újrafuttatás; 40 végrehajtott feladat, sikeres build. | [Napló](../reports/environment/gradle-verification-20261101.log) |
+| Statikus darabszámok | 23 Lint- és 101 Detekt-jelzés; a tíz értékelt találat elkülönül a végső súlyoshibacél mennyiségétől. | [Találatlista](../reports/static/findings.md), [statikus riport](Compose_Tetris_Statikus_Elemzes.md) |
+| Telefonos állapot | Nincs Androidos telefon; a telefonos tesztek M3-ban következnek. Nem szerepelnek végrehajtottként. | [Köztes állapotjelentés](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) |
+| Riport szerkezete | Azonosító, verzió, összefoglaló, feladatok, eredmények, erőforrások, terv/tény és eltérések szerepelnek. | [Köztes riport](Compose_Tetris_Koztes_Riport.md) |
+| Projektkövetés | #8 és !2 hivatkozása szerepel a riportban; #8 leírásában megtalálható a fájllink. | [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8), [!2](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/merge_requests/2) |
+| Ütemezés | A belső M3-célok és a menetrendi határidők külön szerepelnek. | [Tesztterv](Compose_Tetris_Tesztterv.md), [követelménykövetés](Compose_Tetris_Kovetelmenyek.md) |
+| Hivatkozások és adatformátum | A repón belüli dokumentum- és eredményhivatkozások, az XML/JSON darabszámok ellenőrizve. | A kapcsolódó fájlok és a gépi összesítő. |
+
+## Hivatalos formai követelmények ellenőrzése
+
+Forrás: [köztesriport-kiírás](https://okt.inf.szte.hu/tesztalap/gyakorlat/gyakp3/) és [oktatói minta](https://okt.inf.szte.hu/tesztalap/gyakorlat/Intermediate_report/). Ellenőrzött dokumentum: **ALPHA-TETRIS-KR-002, 1.3 változat**.
+
+| Ellenőrzés | Eredmény |
 |---|---|
-| Felülvizsgált dokumentum/verzió/commit | A reviewer tölti ki |
-| Szerző / reviewer / dátum | A reviewer tölti ki |
-| Módszer | Ellenőrzőlistás szakmai review; eltérések rögzítése issue-val |
-| Tervezett keret | 4 személyóra, külön becslés |
-| Tényleges ráfordítás | Még nincs rögzítve |
-| Következtetés | Nyitott; emberi elfogadás nem történt |
+| Azonosító, cím, dátum | Szerepelnek a címben és a dokumentumadatokban. |
+| Verziókövetés | 1.3 verzió, változástörténet, alapcommit és GitLab-fájltörténet szerepel. |
+| Tagolás | A szoftver, csapattagok és verziótörténet külön alfejezet; a beszámoló nyolc főfejezetre tagolódik. |
+| Dokumentált issue és fájllink | A [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8) létezik; a riport és az issue kölcsönösen hivatkoznak egymásra. |
+| Becsült ráfordítás az issue-ban | A felületen 4d 4h, azaz 36h estimate és `estimate:36h` címke látható. |
+| Leadási formátum | A dokumentum Markdown-fájl a csapat GitLab-repójában. |
 
-Javasolt párok a terv szerint: statikus riport Acsai–Bartl; funkcionális esetek Juhász–Kamarás; köztes riport és ráfordítás Komáromi–Szabó. Saját dokumentumot másik csapattag ellenőrizzen.
+## Az ellenőrzés során rendezett észrevételek
 
-## Ellenőrzőlista
+| Azonosító | Észrevétel | Elvégzett rendezés |
+|---|---|---|
+| REV-001 | A funkcionális lap ismétlődő, üres futási sorokat tartalmazott, miközben nem történt telefonos futás. | M2 állapotjelentés készült; a telefonhiány, az 50 specifikált eset és az M3 végrehajtási terv egyértelmű. |
+| REV-002 | A korábbi szöveg az M3 munkáit a köztes dokumentum hiányosságaként kezelte. | Az eredmények és a következő szakasz feladatai külön fejezetbe kerültek, az átütemezés indoklásával. |
+| REV-003 | Több dokumentum eltérő állapot- és verziószöveget használt. | A köztes riport, tesztterv, specifikáció, környezeti riport és követelménykövetés összehangolva. |
+| REV-004 | Több dokumentumban is hibásan szerepelt az android telefon hiánya, a [devices.txt](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/blob/feature/koztesriport/reports/environment/devices.txt?ref_type=heads) üresen hagyása miatt.| Hibák átírása, issue létrehozása a [devices.txt](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/blob/feature/koztesriport/reports/environment/devices.txt?ref_type=heads) kitöltéssére. |
 
-- [ ] Egyedi azonosító, cím, dátum, verzió és verziótörténet minden jelentésben.
-- [ ] A GitLabban létező issue URL-je és tényleges fájlhivatkozása kölcsönösen szerepel.
-- [ ] Estimate mező, becslést jelölő címke, felelős és M2 mérföldkő rögzített.
-- [ ] A hétfői gyakorlat és CooSpace alapján a határidő november 1. 08:00-ként ellenőrzött.
-- [ ] A statikus és funkcionális projektfeladat változatlan; a JUnit külön kiegészítésként szerepel.
-- [ ] A 87 futásból 86 projektellenőrzés és 1 infrastruktúrapróba elkülönített.
-- [ ] A statikus nyers darabszámok megfelelnek az XML-nek, a 10 súlyos hiba nincs tévesen teljesítettnek jelölve.
-- [ ] A kézi kódáttekintés jelöltjei elkülönülnek az eszköztalálatoktól és a reprodukált hibáktól.
-- [ ] Az 50 F-ID, előfeltétel, lépés, várt eredmény és eredménymező következetes.
-- [ ] A 12 pontos bónusz, szintkorlát, reset és lifecycle orákulumát a csapat elfogadta vagy javította.
-- [ ] A fixture-ek Androidon működnek és bizonyítékkal azonosítottak.
-- [ ] A tényleges órákat személyenként ellenőriztük; az 58 órás javaslatot nem címkézzük tényként elfogadás nélkül.
-- [ ] A terv/tény előrehaladás és eddigi/várható eltérések kifejezetten szerepelnek.
-- [ ] Nincs kitalált Androidos futás, bizonyíték, hibajegy vagy jóváhagyás.
-- [ ] A forrás SHA, telepített APK hash és eszközazonosító egyezik a jegyzőkönyvben.
-- [ ] A fájlhivatkozások feltöltés után is működnek; a hiányzó issue/commit adatok véglegesítve.
-- [ ] Az MI-közreműködés és a felhasznált kérések dokumentáltak.
+## Következtetés és a következő review
 
-## Találatok és javításuk
+Az M2 dokumentumcsomag a lefutott méréseket, a telefonos eszközhiányt és az M3 feladatait következetesen rögzíti. Ez technikai dokumentumellenőrzés; személyes csapattársi vagy oktatói jóváhagyást nem helyettesít. A szerzőn kívüli csapattársi review a november 16-i témához kapcsolódó következő szakasz feladata; tervezett kerete 4 személyóra. A review során a tényleges ellenőrző, dátum, verzió és döntés a #9 feladatban kerül rögzítésre.
 
-| Review-ID | Dokumentum / hely | Észrevétel | Súlyosság | Javító | Állapot / bizonyíték |
-|---|---|---|---|---|---|
-| Kitöltendő | | | | | |
+## M3 dokumentumellenőrzés (2026.12.04.)
 
-Nyitott ellenőrzések: tényleges órák, csapat-orákulumok, Androidos végrehajtás, GitLab-issue és repólink, oktatói jóváhagyás. Ezek nyitott állapota nem emberi review eredménye; a reviewer saját megállapításait a fenti táblába írja.
+MI-segédlettel végzett belső következetesség-ellenőrzés a végső riportra, a jegyzőkönyvre, a hibajegyzékre és a statikus riportra: számok egyeztetése a gépi kimenetekkel, PASS verdiktek szúrópróbája a képernyőképekkel, hivatkozások ellenőrzése. Ez nem helyettesíti a csapattársi felülvizsgálatot (#9), amely nincs rögzítve.
+
+Eredmény: a talált hiányosságok alapján 8 funkcionális esetet szigorítottunk és újrafuttattunk, az API 21 hibaablakról új kép készült, a futásszámok, commit-számok és elavult M2-szövegek javítva.

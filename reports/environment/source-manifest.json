@@ -213,5 +213,7 @@
       "sha256": "8dde20b039bb0e27feb02dab1ebbe5cb88c19ebe65b8cf362a899f82296da618",
       "matches_upstream": true
     }
-  ]
+  ],
+  "verified_at_utc": "2026-11-01T17:00:57.951899+00:00",
+  "verification": "42 main files match the pinned GitHub checkout and the tested copy; no application-source changes."
 }

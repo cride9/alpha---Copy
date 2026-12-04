@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: piece stays at x=11 after three presses [observed: status=Running score=0 line=0 level=1 mute=true piece=[(11, 5), (11, 6), (11, 7), (11, 8)] bricks=0]

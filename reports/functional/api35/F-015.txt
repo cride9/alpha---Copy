@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: no cell below y=23 [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 20), (5, 21), (5, 22), (5, 23)] bricks=0]
+ok: next tick locks the piece and brings the next one [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]

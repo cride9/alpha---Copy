@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: Running after Reset [observed: status=Running score=0 line=0 level=1 mute=false piece=[] bricks=0]
+ok: an active piece appears [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -2), (5, -1), (6, -1), (6, 0)] bricks=0]
+ok: piece falls on the following tick [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -1), (5, 0), (6, 0), (6, 1)] bricks=0]
+ok: exactly one 4-cell active piece [observed: status=Running score=0 line=0 level=1 mute=false piece=[(5, -1), (5, 0), (6, 0), (6, 1)] bricks=0]

@@ -1,58 +1,72 @@
-# Compose Tetris – Követelmények és készültség
+# Compose Tetris – Követelménykövetés az M2 beszámolóhoz
 
-**Azonosító:** ALPHA-TETRIS-REQ-002 · **Verzió:** 1.0-tervezet · **Dátum:** 2026-10-09
+**Azonosító:** ALPHA-TETRIS-REQ-002 · **Verzió:** 1.5 · **Dátum:** 2026.12.04.
 
-A kiindulópont a csapat [tesztterve](Compose_Tetris_Tesztterv.md) és [50 tesztötlete](Compose_Tetris_Kiegeszitesek.md). A választott projektfeladat továbbra is **statikus elemzés és funkcionális tesztelés**. A Tetrishez készült JUnit-csomag a játéklogika további ellenőrzése, nem váltja ki az Androidon végrehajtandó eseteket.
+## Formai előírások – 7 pont
 
-## Határidők és órák
+Az alábbi megfeleltetés a [riportkiírás](https://okt.inf.szte.hu/tesztalap/gyakorlat/gyakp3/) és az [oktatói minta](https://okt.inf.szte.hu/tesztalap/gyakorlat/Intermediate_report/) alapján készült. Fődokumentum: [Köztes riport 1.5](Compose_Tetris_Koztes_Riport.md).
 
-A csapat hétfőn jár gyakorlatra. A [nyilvános menetrend](https://okt.inf.szte.hu/tesztalap/menetrend/) szerinti 5. hét egységtesztelés (október 5.), 6. hét lefedettség (október 12.), 7. hét feketedoboz (október 19.), 8. hét köztes bemutató (november 2.), 10. hét dokumentumfelülvizsgálat (november 16.).
-
-| Esemény | Időpont (Europe/Budapest) | Megjegyzés |
-|---|---|---|
-| Következő gyakorlat | 2026-10-12, hétfő | 6. hét; az 5. gyakorlat anyaga addigra átveendő |
-| M2 riport feltöltése | **2026-11-01, vasárnap 08:00** | A bemutató hetét megelőző vasárnap |
-| M2 bemutató | 2026-11-02, hétfő | Nem az október 12-i alkalom |
-| Végső riport feltöltése | **2026-12-06, vasárnap 08:00** | A december 7-i hét előtt |
-
-Eltérő CooSpace-közlés esetén az ottani határidőt kell alkalmazni. A CooSpace-t ebben a munkában nem ellenőriztük.
-
-## Köztes riport: minden értékelési szempont
-
-Az [oktatói kiírás](https://okt.inf.szte.hu/tesztalap/gyakorlat/gyakp3/) és a [minta](https://okt.inf.szte.hu/tesztalap/gyakorlat/Intermediate_report/) alapján:
-
-| Elvárás | Pont | Hol szerepel / mi hiányzik? |
+| Formai követelmény | Pont | Megvalósítás |
 |---|---:|---|
-| Egyedi dokumentumazonosító, cím, dátum | 1 | Köztes riport dokumentumadatai elkészültek |
-| Verziókövetési adatok | 1 | Verziótörténet elkészült; commit/push a csapat feladata |
-| Strukturált dokumentum | 1 | A mintának megfelelő fejezetek elkészültek |
-| Dokumentált GitLab-issue | 2 | **Létrehozandó**, kész szöveg az átadási dokumentumban |
-| Becsült ráfordítás az issue-ban | 2 | **Rögzítendő:** 36 személyóra, estimate mező és címke |
-| Vezetői összefoglaló | 1 | Elkészült; az Androidos végrehajtás hiányát is jelzi |
-| Elvégzett feladatok | 2 | Build, JUnit, Lint, Detekt, specifikáció és dokumentáció |
-| Elért eredmények | 2 | Nyers eredmények és készültségi mutatók |
-| Tényleges idő és erőforrások | 1 | Erőforrások rögzítve; **a 58 órás előzetes becslés még jóváhagyandó** |
-| Előrehaladás a teszttervhez képest | 1 | Terv/tény táblázat, 0/25 Androidos eset |
-| Eddigi és várható eltérések, indoklás | 1 | Kifejezetten dokumentálva |
+| Dokumentumazonosító, cím, dátum | 1 | A riport címe és 1. fejezete. |
+| Verziókövetési adatok | 1 | 1.3. alfejezet, mérési alapcommit, fájltörténet, !2 MR. |
+| Strukturált dokumentum | 1 | Nyolc számozott fejezet; a minta szerinti külön szoftver-, csapattag- és verziótörténeti alfejezet. |
+| Dokumentált GitLab-issue | 2 | [#8](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/8), a riport hivatkozásával. |
+| Becsült ráfordítás az issue-ban | 2 | #8: 36h estimate és `estimate:36h` címke. |
 
-A helyi tervezet még nem beadásra kész: a GitLab-issue, a tényleges munkanapló ellenőrzése, a csapatfelülvizsgálat és a repóba feltöltés szükséges. Az összes pontot az oktató ítéli meg, nem ez a táblázat.
+A leadási formátum **Markdown (`.md`)**, a [kurzuskövetelmények](https://okt.inf.szte.hu/tesztalap/gyakorlat/kovetelmenyek/) szerint. A fájl a csapat GitLab-repójában érhető el; a #8 issue-ból közvetlenül megnyitható. Az issue estimate értéke 36h (a felületen 4d 4h), címkéje `estimate:36h`; a november 1-jei ellenőrzéskor mindkettő szerepelt.
 
-## A terv vállalásai és a félév végére előírt mennyiségek
+## Tartalmi elemek – 8 pont
 
-| Terület | Elvárás | Jelenlegi állapot |
+| Tartalmi követelmény | Pont | Megvalósítás |
+|---|---:|---|
+| Vezetői összefoglaló | 1 | 2. fejezet. |
+| Elvégzett feladatok | 2 | 3. fejezet, feladat- és termékhivatkozások. |
+| Elért eredmények | 2 | 4. fejezet, JUnit/Lint/Detekt és a telefonos tesztek köztes állapota. |
+| Tényleges idő és egyéb erőforrások | 1 | 5. fejezet: GitLabban rögzített 17h 12m, eszközök és szoftververziók. |
+| Előrehaladás a teszttervhez képest | 1 | 6. fejezet, terv/tény összesítés. |
+| Eddigi és várható eltérések, indoklás | 1 | 7. fejezet, átütemezés, ráfordítás és dokumentálási időpont. |
+
+A mintában bemutatott lefedettségi adatok másik projekt példái. A Compose Tetris választott kódalapú feladata statikus elemzés; a riport a saját méréseket tartalmazza, és a 2026.11.01-i lefedettségmérést a [köztes riport 4.5. fejezete](Compose_Tetris_Koztes_Riport.md) tartalmazza.
+
+## M2 eredményei és M3 feladatai
+
+| Terület | M2 köztes eredmény | M3 folytatás |
 |---|---|---|
-| M2 belső cél | Első statikus riport + legalább 25 végrehajtott funkcionális eset | Statikus munkaváltozat kész; **0/25 Androidos eset** |
-| Végső statikus feladat | Legalább **10 súlyos szabálysértés** részletes elemzése | 10 eszköztalálat részletes triázsa és külön kézi hibajelöltek; **10 súlyos találat még nem igazolt** |
-| Végső funkcionális feladat | Legalább **50 különálló végrehajtott eset**, pass/fail értékeléssel | 50 specifikáció és jegyzőkönyv kész; **0/50 végrehajtott** |
-| Másodlagos környezet | A tesztterv szerinti alaptesztek API 21-en is | Nem futott |
-| Emberi felülvizsgálat | Másik csapattag ellenőrzi az anyagokat | Ellenőrzőlista kész; felülvizsgálat még nem történt |
+| Build és forrásazonosítás | Sikeres debug build, 42/42 egyező main fájl. | Eszközre telepítés és futtatási adatok. |
+| JUnit | 87/87 sikeres futás, esetszintű eredmények. | Regressziós újrafuttatás a változások után. |
+| Statikus elemzés | Lint 23/0, Detekt 101; tíz részletes értékelés, öt kézi hibajelölt. | Találatok további minősítése és a végső statikus feladat lezárása. |
+| Funkcionális tesztek | 50 részletes specifikáció. Telefonos futás még nem történt. | Első 25 prioritásos eset, majd a teljes 50-es katalógus és API 21 alappróba. |
+| Dokumentáció | M2 riport, környezeti és tesztriportok, technikai ellenőrzési jegyzőkönyv. | November 16-i dokumentumreviewhoz kapcsolódó csapattársi ellenőrzés; végső összesítés. |
 
-Forrás: [projektkövetelmények](https://okt.inf.szte.hu/tesztalap/gyakorlat/kovetelmenyek/). Az eszközök által kiírt 124 jelzés nem jelent 124 külön hibát vagy 124 súlyos problémát. A „10 kiválasztott találat” eredeti tervszöveg szigorítása szükséges, mert a kiírás súlyos szabálysértéseket kér. Ha nem található 10 indokolható súlyos probléma, oktatói egyeztetés kell; a lefedettségi alternatívára önkényesen nem váltottunk át.
+A tíz súlyos statikus szabálysértés és az 50 végrehajtott funkcionális eset a [végső riport követelménye](https://okt.inf.szte.hu/tesztalap/gyakorlat/gyakp3/). Az M2 ezek aktuális előrehaladását mutatja be; az első 25 eszközös futás korábbi belső céldátumának módosítását a riport külön indokolja.
 
-## Felkészülés az 5. gyakorlat anyagából
+## Féléves menetrend
 
-A [unit óra](https://okt.inf.szte.hu/tesztalap/gyakorlat/unit/) a JUnit, teszteset, assertion, fixture, egység- és integrációs teszt elkülönítését tanítja. A saját Tetris-csomag 64 logikai egységtesztből és 22 ViewModel-integrációs ellenőrzésből áll; az eredeti 2+2 teszt külön infrastruktúraellenőrzés. A csapatnak a forrás alapján be kell tudnia mutatni a kezdeti állapotot, bemenetet és elvárt kimenetet, valamint a határértékek választását.
+| Esemény | Időpont, Europe/Budapest |
+|---|---|
+| M2 menetrendi feltöltés | 2026.11.01. 08:00 |
+| Köztes bemutató, hétfői csoport | 2026.11.02. |
+| Dokumentumreview témájú gyakorlat | 2026.11.16. hete |
+| Statikus kódanalízis témájú gyakorlat | 2026.11.23. hete |
+| M3 végső feltöltés | 2026.12.06. 08:00 |
 
-Az óra Bookstore-feladatai külön gyakorlófeladatok; ezek elkészítését ez a Tetris-projektcsomag nem állítja. A [lefedettségi óra](https://okt.inf.szte.hu/tesztalap/gyakorlat/cover/) line/branch coverage, a [feketedoboz óra](https://okt.inf.szte.hu/tesztalap/gyakorlat/bbox/) ekvivalenciaparticionálás, határérték és döntési/állapotátmeneti esetek ismeretét kéri. Lefedettséget nem mértünk, erre számszerű eredményt nem adunk.
+Forrás: [féléves menetrend](https://okt.inf.szte.hu/tesztalap/menetrend/). Csoportos eltérés esetén a CooSpace-közlés az irányadó. A riport véglegesítésének tényleges időpontját a verziótörténet és a GitLab-commitok őrzik; az időbeli eltérést a köztes riport 7. fejezete tartalmazza.
 
-A [dokumentumfelülvizsgálati óra](https://okt.inf.szte.hu/tesztalap/gyakorlat/docrev/) szempontjaihoz a külön felülvizsgálati ellenőrzőlista használható. A készültség, bizonyíték, verzió és dokumentumközi következetesség ellenőrzését a csapat végzi el.
+## M3 végső riport – követelmények megfeleltetése (2026.12.04.)
+
+| Követelmény | Pont | Megvalósítás ([végső riport](Compose_Tetris_Vegso_Riport.md)) | Állapot |
+|---|---:|---|---|
+| Azonosító, cím, dátum | 1 | 1. fejezet | Kész |
+| Verziókövetési adatok | 1 | 1. és 1.2. fejezet | Kész |
+| Strukturált dokumentum | 1 | 12 fejezet | Kész |
+| Dokumentált GitLab-issue | 2 | 1. fejezet | **Csapat: issue felvétele** |
+| Becsült ráfordítás az issue-ban | 2 | 1. fejezet | **Csapat** |
+| Vezetői összefoglaló | 2 | 2. | Kész |
+| Tesztelési feladat | 1 | 3. | Kész |
+| Projekttermékek | 1 | 4. | Kész |
+| Elért eredmények | 2 | 5. | Kész |
+| Tényleges idő és erőforrások | 2 | 6. | **Csapat: tényleges órák** |
+| Kódalapú eredmények (10 súlyos szabálysértés) | 5 | 7. | Kész (11 + lefedettség) |
+| Nem kódalapú eredmények (50 funkcionális teszt) | 5 | 8. | Kész |
+| Projektmenedzsment: issue-k és emlékeztetők | 5 | 9. | **Csapat: M3 issue-k és emlékeztetők** |

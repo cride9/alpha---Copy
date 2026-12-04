@@ -1,56 +1,58 @@
 # Compose Tetris – Környezet és verzióazonosítás
 
-**Azonosító:** ALPHA-TETRIS-ENV-002 · **Verzió:** 1.0 · **Dátum:** 2026-10-09
+**Azonosító:** ALPHA-TETRIS-ENV-002 · **Verzió:** 1.4 · **Dátum:** 2026.12.04.
+**Kapcsolódó feladat:** [#3 – Környezet és APK](https://git-okt.sed.inf.szte.hu/softwaretesting2026/in1091la8/alpha/-/issues/3).
 
-## Vizsgált program
+## Forrás és eredmények helye
 
-- Upstream: <https://github.com/vitaviva/compose-tetris>
-- Upstream commit: `234416c455cd0b5524b7f2a7e91aaa9f6206457a`.
-- ALPHA munkakönyvtár: `software/compose-tetris`; forrása az upstream commit archívuma, nem beágyazott Git-repozitórium.
-- Licence: az eredeti [LICENSE](../software/compose-tetris/LICENSE) megőrizve.
-- A fő alkalmazáskód és erőforrások változatlanok. Eltérések: `app/build.gradle` tesztbeállításai és JUnit/coroutines-test függőségei, a hozzáadott `app/src/test` tesztek.
-- GitLab commitazonosító: **nincs új commit**, a felhasználó kérésére nem commitoltunk/pusholtunk. Az upstream SHA és a forrásfájlok hash-listája azonosítja a most vizsgált állapotot.
+Az alkalmazás forrása a [GitHub-projekt](https://github.com/vitaviva/compose-tetris), vizsgált commitja [`234416c455cd0b5524b7f2a7e91aaa9f6206457a`](https://github.com/vitaviva/compose-tetris/tree/234416c455cd0b5524b7f2a7e91aaa9f6206457a). A [MIT-licenc](https://github.com/vitaviva/compose-tetris/blob/234416c455cd0b5524b7f2a7e91aaa9f6206457a/LICENSE) az upstreamben található. A GitLab ALPHA repó dokumentációt, nyers eredményeket és mérési manifesteket tartalmaz; nem szükséges ide másolni a teljes alkalmazást vagy az SDK-t.
 
-A [forrásmanifest](../reports/environment/source-manifest.json) fájlonként azonosítja a vizsgált main forrásokat. Az eredeti repo HEAD-jével összehasonlított main fájlok között nincs eltérés.
+A helyi GitHub-checkout és a saját JUnit-tesztekkel kiegészített munkapéldány 42 main fájlját 2026.11.01-jén a [forrásmanifest](../reports/environment/source-manifest.json) SHA-256 értékeivel összehasonlítottuk: **42/42 egyezés**. Az alkalmazás fő forrásai és erőforrásai változatlanok; a kiegészítések tesztforrások és tesztfüggőségek. A [tesztforrás-manifest](../reports/unit/test-source-manifest.json) ezeket külön azonosítja.
 
-## Igazolt eszközök és build
+## A november 1-i futás környezete
 
-| Eszköz / beállítás | Tényleges érték |
+| Eszköz / beállítás | Érték |
 |---|---|
-| Gép | Windows, helyi munkakörnyezet |
+| Operációs rendszer | Windows, helyi munkakörnyezet |
 | JDK | Eclipse Temurin 17.0.20.1+1 |
-| Gradle | 7.3-rc-1, a projekt wrapperjének megfelelően |
+| Gradle | 7.3-rc-1 |
 | Android Gradle Plugin / Lint | 7.1.2 |
-| Kotlin | 1.6.10 |
-| Compose | 1.1.1 |
+| Kotlin / Compose | 1.6.10 / 1.1.1 |
 | compileSdk / targetSdk / minSdk | 32 / 32 / 21 |
-| Android platform / build-tools | API 32 / 30.0.3 |
+| Android SDK platform / build-tools | API 32 / 30.0.3 |
 | ADB platform-tools | 37.0.1 |
-| Detekt | CLI 1.23.8; alapkonfiguráció, típusfeloldás nélkül |
+| Detekt CLI | 1.23.8; alapkonfiguráció, típusfeloldás nélkül |
 | Tesztfüggőségek | JUnit 4.13.2, kotlinx-coroutines-test 1.6.0 |
 
-A hordozható eszközök `.tools/` alatt vannak és nem kerülnek verziókövetésbe. Nem módosítottuk a gép rendszerkörnyezeti beállításait. Beszerzési URL-ek és archívum SHA-256 értékek: [tool-manifest.json](../reports/environment/tool-manifest.json). Az Android Studio és Android Emulator működését nem igazoltuk.
+Beszerzési URL-ek és archívumhash-ek: [tool-manifest.json](../reports/environment/tool-manifest.json). Az eszközöket a meglévő helyi telepítésből használtuk; rendszerbeállítást nem módosítottunk.
 
-Sikeres feladatok: `:app:testDebugUnitTest`, `:app:lintDebug`, `:app:assembleDebug`. Nyers [buildnapló](../reports/environment/gradle-verification.log), [eredményösszesítő](../reports/run-summary.json).
+## Végrehajtott feladatok és APK
 
-## APK
+A `:app:testDebugUnitTest`, `:app:lintDebug` és `:app:assembleDebug` feladatok 2026.11.01-jén sikeresen lefutottak, `--rerun-tasks` kapcsolóval. A [napló](../reports/environment/gradle-verification-20261101.log) **40 végrehajtott feladatot, 49 másodpercet és BUILD SUCCESSFUL** eredményt rögzít. A teszteredmény 87/87 sikeres; Lint 23 warning/0 error; Detekt 101 jelzés. Az összesítést a [run-summary.json](../reports/run-summary.json) tartalmazza. A korábbi alapmérés összesítője a [2026.10.09-i JSON](../reports/run-summary-20261009.json).
 
-Elkészült helyi debug APK: `software/compose-tetris/app/build/outputs/apk/debug/app-debug.apk` (a buildkönyvtár ignorált).
-
-**SHA-256:** `297f5c20cbff2a50392106642d6a79bba883202d9e262fc68f7507c85c93d2ee`
-
-Egy új build hash-e változhat. A csapat által ténylegesen telepített APK hash-ét a funkcionális jegyzőkönyvbe be kell írni. A build sikere nem igazolja a telepítést és indítást.
+Az új debug APK SHA-256 értéke: **`9035f72ab68d2f3ee5300ca36898fdc810494a42087fa60f52b463666254faf5`**. A buildkimenet a helyi alkalmazásprojektben marad, nem került a GitLabra. Egy új build hash-e változhat; a valóban telepített APK hash-ét külön kell a funkcionális jegyzőkönyvben rögzíteni.
 
 ## Androidos végrehajtási környezet
 
-Az ADB eszközlistája a méréskor üres: [devices.txt](../reports/environment/devices.txt). Emiatt telepítés, indítás, hang, Android-életciklus és kézi funkcionális végrehajtás **nem történt**.
-
-Terv: elsődleges Pixel 2 / API 35, másodlagos API 21. Ezek jelenleg tervezett profilok, nem futtatási bizonyítékok. A virtuális vagy fizikai eszköz tényleges azonosítója, Android-verziója és felbontása a végrehajtás előtt rögzítendő.
+**M2-állapot (2026.11.01.); az M3 végrehajtást lásd a dokumentum végén.** A telefonos vizsgálatok az M3 időszakban lesznek végrehajtva. A [november 1-i ADB-eszközlista](../reports/environment/devices-20261101.txt) üres, és kitöltendő. Az M3 környezet-előkészítés része telefon vagy Android-emulátor biztosítása; a terv elsődleges API 35 és másodlagos API 21 környezetet tartalmaz. A következő futásoknál rögzítjük az eszközt, az Android-verziót, a felbontást és a ténylegesen telepített APK hash-ét.
 
 ```powershell
-.\.tools\android-sdk\platform-tools\adb.exe devices -l
-.\.tools\android-sdk\platform-tools\adb.exe install -r .\software\compose-tetris\app\build\outputs\apk\debug\app-debug.apk
-.\.tools\android-sdk\platform-tools\adb.exe shell am start -n com.jetgame.tetris/.MainActivity
+adb devices -l
+adb -s ESZKOZAZONOSITO install -r app\build\outputs\apk\debug\app-debug.apk
+adb -s ESZKOZAZONOSITO shell am start -n com.jetgame.tetris/.MainActivity
 ```
 
-Több eszköznél minden parancshoz `-s ESZKOZAZONOSITO` kell. A tesztesetek Androidon való tényleges futtatását a csapat dokumentálja; JUnit-eredményből erre nem következtetünk.
+A sikeres build és JVM-teszt nem igazolja a tényleges telepítést. A kézi eredmények a [funkcionális jegyzőkönyvbe](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) kerülnek.
+
+## M3: emulátoros végrehajtás (2026.12.04.)
+
+| Adat | Érték |
+|---|---|
+| Emulátor | Android Emulator 37.2.13, WHPX, headless, `swiftshader_indirect` |
+| Elsődleges AVD | Android 15 / API 35, x86_64, 480×960, 160 dpi, 4 mag, 3072 MB |
+| Másodlagos AVD | Android 5.0 / API 21, x86_64, 480×960 |
+| Telepített APK SHA-256 | `9035f72ab68d2f3ee5300ca36898fdc810494a42087fa60f52b463666254faf5` (a november 1-jei APK) |
+| Futtató | AndroidJUnitRunner, [FunctionalTest.kt](../reports/functional/source/FunctionalTest.kt), [run_functional.py](../reports/functional/source/run_functional.py) |
+| Hozzáadott tesztfüggőség | `androidx.test.ext:junit:1.1.5`, `androidx.test:runner:1.5.2` |
+
+A „telefonos” elnevezés a korábbi fejezetekben a tervet őrzi; a végrehajtás emulátoron történt, fizikai telefonon nem.

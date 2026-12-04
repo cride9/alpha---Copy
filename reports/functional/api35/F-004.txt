@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: paused [observed: Paused]
+ok: nothing changes for 2 s [observed: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 7), (5, 8), (5, 9), (5, 10)] bricks=0]

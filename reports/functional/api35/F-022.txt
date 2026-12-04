@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: colliding rotation rejected [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]
+ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]
+ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(5, 9), (5, 8), (5, 7), (6, 8)] bricks=1]

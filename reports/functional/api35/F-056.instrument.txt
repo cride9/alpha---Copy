@@ -1,0 +1,41 @@
+INSTRUMENTATION_STATUS: class=com.jetgame.tetris.FunctionalTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.jetgame.tetris.FunctionalTest:
+INSTRUMENTATION_STATUS: test=f056
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.jetgame.tetris.FunctionalTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: F-056: game is paused when the app goes to background during line clearing [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 7), (5, 6), (5, 5), (6, 6)] bricks=3]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f056(FunctionalTest.kt:984)
+
+INSTRUMENTATION_STATUS: stream=
+Error in f056(com.jetgame.tetris.FunctionalTest):
+java.lang.AssertionError: F-056: game is paused when the app goes to background during line clearing [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 7), (5, 6), (5, 5), (6, 6)] bricks=3]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f056(FunctionalTest.kt:984)
+
+INSTRUMENTATION_STATUS: test=f056
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 11.542
+There was 1 failure:
+1) f056(com.jetgame.tetris.FunctionalTest)
+java.lang.AssertionError: F-056: game is paused when the app goes to background during line clearing [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 7), (5, 6), (5, 5), (6, 6)] bricks=3]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.jetgame.tetris.FunctionalTest.done(FunctionalTest.kt:85)
+	at com.jetgame.tetris.FunctionalTest.f056(FunctionalTest.kt:984)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

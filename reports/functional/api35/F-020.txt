@@ -1,0 +1,6 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+piece [(11, 7), (11, 8), (11, 9), (11, 10)] -> [(8, 8), (9, 8), (10, 8), (11, 8)]
+ok: inside the board [observed: status=Running score=0 line=0 level=1 mute=true piece=[(8, 8), (9, 8), (10, 8), (11, 8)] bricks=0]
+ok: no overlap with locked cells [observed: status=Running score=0 line=0 level=1 mute=true piece=[(8, 8), (9, 8), (10, 8), (11, 8)] bricks=0]

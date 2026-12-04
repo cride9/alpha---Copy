@@ -1,0 +1,8 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+lines=0 level=1 tick intervals ms: [639, 650, 649, 650, 647, 656, 648, 650, 664, 662, 667]
+lines=20 level=2 tick intervals ms: [650, 668, 664, 668, 681, 667, 651, 683, 666, 650, 684]
+lines=200 level=10 tick intervals ms: [667, 622, 655, 645, 657, 658, 652, 647, 643, 651, 655]
+ok: level 1 median 650+-40 ms [observed: 650]
+FAILED CHECK: level 2 median 595+-40 ms [observed: 667]
+FAILED CHECK: level 10 median 155+-40 ms [observed: 652]

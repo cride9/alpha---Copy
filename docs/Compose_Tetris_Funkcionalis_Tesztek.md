@@ -1,12 +1,12 @@
 # Compose Tetris – Funkcionális tesztspecifikáció
 
-**Azonosító:** ALPHA-TETRIS-FT-002 · **Verzió:** 1.0-tervezet · **Dátum:** 2026-10-09
+**Azonosító:** ALPHA-TETRIS-FT-002 · **Verzió:** 1.4 · **Dátum:** 2026.12.04.
 
-Az F-001–F-050 azonosítók és témák változatlanul az eredeti [kiegészítő munkanyag](Compose_Tetris_Kiegeszitesek.md) katalógusát követik. Az alábbiak végrehajtható lépések, **nem végrehajtási eredmények**. Mind az 50 eset kezdetben NOT RUN; [végrehajtási jegyzőkönyv](Compose_Tetris_Funkcionalis_Jegyzokonyv.md).
+Az F-001–F-050 azonosítók és témák változatlanul az eredeti [kiegészítő munkanyag](Compose_Tetris_Kiegeszitesek.md) katalógusát követik. Az alábbi 50 eset az M2-ben elkészült tesztspecifikáció. **A telefonos teszteket az M3 szakaszra ütemeztük.** A tervezett futások és a kapcsolódó automatizált bizonyítékok a [végrehajtási jegyzőkönyvben](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) szerepelnek (2026.12.04-től az M3 eredményekkel).
 
 ## Tesztbázis, adatok és közös előfeltételek
 
-**B1:** README: Android minimum 21, hét alakzattípus, játékvezérlés és 1/2/3/4 sorra 100/300/700/1500 pont. **B2:** tesztterv és csapat által véglegesítendő forrásalapú elvárások: 12 pontos lerakási bónusz, 20 soronként szintlépés, 10-es szintkorlát, reset/lifecycle működés. B2 csapatjóváhagyása még szükséges; az implementáció nem független bizonyíték a specifikáció helyességére. A wall-kick esetek pályán belüli, ütközésmentes eredményt kérnek, konkrét verseny-Tetris forgatási rendszert nem feltételeznek.
+**B1:** README: Android minimum 21, hét alakzattípus, játékvezérlés és 1/2/3/4 sorra 100/300/700/1500 pont. **B2:** a teszttervhez rögzített, forrásból származtatott működési feltételezések: 12 pontos lerakási bónusz, 20 soronként szintlépés, 10-es szintkorlát, reset/lifecycle működés. B2 a kódalapú logikai ellenőrzések tesztbázisa; a README-vel való eltérést külön vizsgáljuk. A wall-kick esetek pályán belüli, ütközésmentes eredményt kérnek, konkrét verseny-Tetris forgatási rendszert nem feltételeznek.
 
 Minden futás előtt: az APK SHA és az eszköz adatai rögzítettek; a telepítés/indítás sikeres; a 12×24 pálya látható; animáció nem folyamatban; a dátum, végrehajtó és bizonyíték azonosítója a jegyzőkönyvbe kerül. P1 magas, P2 normál prioritás. A PR-számok a tesztterv termékkockázatai. A grid koordinátái: x=0…11 balról, y=0…23 fentről; a negatív y a belépő alakzatnál megengedett.
 
@@ -94,7 +94,7 @@ ROW-1/2/3 esetén az alsó sorok tartománya rendre 23..23 / 22..23 / 21..23. A 
 | F-038 · P1 · PR3 | LV-179, majd újabb sor-előkészítés | Törölj egy sort; rögzítsd 180-at; végezz további 20 sor törlést vagy külön LV-200 ellenőrzést | 179-nél Level=9, 180-nál 10; 200-nál is 10 (B2); a külön fixture nem egy folyamatos játékmenet bizonyítéka |
 | F-039 · P1 · PR3,PR8 | Ugyanaz az eszköz, szabad pálya szint 1 és 2, majd 10 | Videózd legalább 10-10 tick intervallumát; első ticket hagyd ki; hasonlíts mediánt; ismételd új fixture-rel | A tickek a szinttel gyorsulnak; forrásból javasolt periódus 650/595/155 ms, mérési tolerancia előre rögzítendő (B2) |
 | F-040 · P2 · PR5 | LV-200 | Fotózd normál rendszerbetűméretnél a Level mezőt | A 10 teljesen, olvashatóan jelenik meg; nincs levágott számjegy |
-| F-041 · P2 · PR5 | R + ROW-1, isMute=false, eszköz médiahangerő hallható | Külön mozgás, Rotate, Drop és sortörlés; készíts hangos felvételt vagy tesztelői megfigyelést | Az eseményekhez tartozó hangok hallhatók, nincs hangkezelési hiba; a bemenet/rendszermixer is ellenőrzött |
+| F-041 · P1 · PR5 | R + ROW-1, isMute=false, eszköz médiahangerő hallható | Külön mozgás, Rotate, Drop és sortörlés; készíts hangos felvételt vagy tesztelői megfigyelést | Az eseményekhez tartozó hangok hallhatók, nincs hangkezelési hiba; a bemenet/rendszermixer is ellenőrzött |
 | F-042 · P1 · PR5 | Hang engedélyezett, F-041-ben hallható mozgáshang | Nyomj Mute-ot; adj mozgás és forgatás parancsot | Némításjelzés aktív, új effektek nem hallhatók; már lejátszott hang végét külön kezeljük |
 | F-043 · P2 · PR5 | Némított R | Nyomj Mute-ot; mozgás és forgatás | Jelzés kikapcsol, az új effektek újra hallhatók |
 | F-044 · P2 · PR4,PR5 | Némított, nem üres játék | Reset; animáció vége; új játék indítása; mozgás | Némítás megmarad, új eseményhang sem szól (B2) |
@@ -105,12 +105,23 @@ ROW-1/2/3 esetén az alsó sorok tartománya rendre 23..23 / 22..23 / 21..23. A 
 | F-049 · P1 · PR4 | GO, animáció befejeződött | Reset egyszer; várd meg az új alakzat megjelenését | Tiszta új játék, Score=0, Lines=0, Level=1; nincs régi blokk (B2) |
 | F-050 · P2 · PR10 | Eszköz helyi ideje és időzónája rögzített | Hasonlítsd az órát a rendszeridőhöz; figyeld XX:59→következő perc átmenetét | Helyi óra/percek helyesek, a kijelzés legkésőbb 2 s-on belül frissül; villogó kettőspont nem módosítja az időt |
 
-## M2-re kiválasztott első 25 végrehajtás
+## M3 első végrehajtási csoportja – 25 prioritásos eset
 
-F-001…F-015, F-017, F-018, F-024, F-025, F-029, F-030, F-035, F-036, F-042, F-045. Ezek lefedik a telepítés/vezérlés, határok, állapotváltás, sortörlés, pontozás, szint, hang és háttérbe lépés alapjait. A kijelölt sorrend tervezési javaslat, nem készültségi állítás.
+F-001…F-015, F-017, F-018, F-024, F-025, F-029, F-030, F-035, F-036, F-041, F-042, F-045. Ezek lefedik a telepítés/vezérlés, határok, állapotváltás, sortörlés, pontozás, szint, hang és háttérbe lépés alapjait.
 
 ## Másodlagos környezet és további kockázatok
 
 API 21 smoke: F-001, F-002, F-009, F-017, F-024, F-004, F-005, F-007, F-029, F-042, F-046. Ezek az elsődleges 50 ismétlései, nem növelik az egyedi esetszámot.
 
 PR7 alakzatgenerálási eloszlás, PR8 tartós terhelés, PR9 konfigurációváltás további esetei a 50-es katalóguson túl szükségesek lehetnek. Az első automatizált tartalékteszt hét külön alakzatot ellenőriz, nem bizonyít statisztikai egyenletességet. Képernyőforgatási elvárást a csapatnak egyeztetnie kell a manifest által engedett orientációkkal; nem dokumentált orákulum alapján ne adjatok PASS-t.
+
+
+## December 4-i végrehajtás
+
+Az 50 eset 2026.12.04-én automatizáltan, emulátoron végrehajtásra került; az eredmények a [jegyzőkönyvben](Compose_Tetris_Funkcionalis_Jegyzokonyv.md) szerepelnek. A fenti „M3-ra ütemeztük” megjegyzések a specifikáció M2-es állapotát őrzik.
+
+## November 1-jei eredménykapcsolat (történeti)
+
+2026.11.01-jén a játéklogika 87 JUnit-futása sikeres volt; ezek nem Androidos PASS-eredmények. Részletek: [87 futásos melléklet](../reports/unit/test-cases.md).
+
+1.4 (2026.12.04.): a végrehajtás eredményei a jegyzőkönyvbe kerültek; az esetek szövege nem változott.

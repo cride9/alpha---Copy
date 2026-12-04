@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: falls step by step to the floor [observed: [17, 18, 19, 20, 21]]
+ok: locks and next piece arrives [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]

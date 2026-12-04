@@ -1,0 +1,93 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: Z rotation 1: 4 distinct cells inside board [observed: [(4, 7), (5, 7), (5, 8), (6, 8)]]
+ok: Z rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: Z rotation 2: 4 distinct cells inside board [observed: [(4, 9), (4, 8), (5, 8), (5, 7)]]
+ok: Z rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: Z rotation 3: 4 distinct cells inside board [observed: [(6, 9), (5, 9), (5, 8), (4, 8)]]
+ok: Z rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: Z rotation 4: 4 distinct cells inside board [observed: [(6, 7), (6, 8), (5, 8), (5, 9)]]
+ok: Z rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: Z: original orientation and x origin after 4 rotations [observed: [(6, 7), (6, 8), (5, 8), (5, 9)]]
+ok: fixture sync: automatic tick observed
+ok: S rotation 1: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (5, 7), (6, 7)]]
+ok: S rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: S rotation 2: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (4, 8), (4, 7)]]
+ok: S rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: S rotation 3: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (5, 9), (4, 9)]]
+ok: S rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: S rotation 4: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (6, 8), (6, 9)]]
+ok: S rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: S: original orientation and x origin after 4 rotations [observed: [(5, 7), (5, 8), (6, 8), (6, 9)]]
+ok: fixture sync: automatic tick observed
+ok: I rotation 1: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (7, 8)]]
+ok: I rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: I rotation 2: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (5, 6)]]
+ok: I rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: I rotation 3: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (3, 8)]]
+ok: I rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: I rotation 4: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (5, 10)]]
+ok: I rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: I: original orientation and x origin after 4 rotations [observed: [(5, 7), (5, 8), (5, 9), (5, 10)]]
+ok: fixture sync: automatic tick observed
+ok: T rotation 1: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (4, 8), (5, 7)]]
+ok: T rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 2: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (5, 9), (4, 8)]]
+ok: T rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 3: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (6, 8), (5, 9)]]
+ok: T rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: T rotation 4: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]
+ok: T rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: T: original orientation and x origin after 4 rotations [observed: [(5, 9), (5, 8), (5, 7), (6, 8)]]
+ok: fixture sync: automatic tick observed
+ok: O rotation 1: 4 distinct cells inside board [observed: [(5, 7), (5, 8), (4, 7), (4, 8)]]
+ok: O rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: O rotation 2: 4 distinct cells inside board [observed: [(4, 8), (5, 8), (4, 9), (5, 9)]]
+ok: O rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: O rotation 3: 4 distinct cells inside board [observed: [(5, 9), (5, 8), (6, 9), (6, 8)]]
+ok: O rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: O rotation 4: 4 distinct cells inside board [observed: [(6, 8), (5, 8), (6, 7), (5, 7)]]
+ok: O rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: O: original orientation and x origin after 4 rotations [observed: [(6, 8), (5, 8), (6, 7), (5, 7)]]
+ok: fixture sync: automatic tick observed
+ok: L rotation 1: 4 distinct cells inside board [observed: [(4, 8), (4, 7), (5, 7), (6, 7)]]
+ok: L rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: L rotation 2: 4 distinct cells inside board [observed: [(5, 9), (4, 9), (4, 8), (4, 7)]]
+ok: L rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: L rotation 3: 4 distinct cells inside board [observed: [(6, 8), (6, 9), (5, 9), (4, 9)]]
+ok: L rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: L rotation 4: 4 distinct cells inside board [observed: [(5, 7), (6, 7), (6, 8), (6, 9)]]
+ok: L rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: L: original orientation and x origin after 4 rotations [observed: [(5, 7), (6, 7), (6, 8), (6, 9)]]
+ok: fixture sync: automatic tick observed
+ok: J rotation 1: 4 distinct cells inside board [observed: [(4, 7), (4, 8), (5, 8), (6, 8)]]
+ok: J rotation 1: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: J rotation 2: 4 distinct cells inside board [observed: [(4, 9), (5, 9), (5, 8), (5, 7)]]
+ok: J rotation 2: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: J rotation 3: 4 distinct cells inside board [observed: [(6, 9), (6, 8), (5, 8), (4, 8)]]
+ok: J rotation 3: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: fixture sync: automatic tick observed
+ok: J rotation 4: 4 distinct cells inside board [observed: [(6, 7), (5, 7), (5, 8), (5, 9)]]
+ok: J rotation 4: no separate y shift [observed: Offset(5.0, 8.0)]
+ok: J: original orientation and x origin after 4 rotations [observed: [(6, 7), (5, 7), (5, 8), (5, 9)]]

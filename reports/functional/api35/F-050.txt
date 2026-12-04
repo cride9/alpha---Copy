@@ -1,0 +1,9 @@
+RESULT: CHECKS_OK
+ok: activity launched
+device time zone: Europe/Budapest
+clock row glyphs: [2, 2, 5, 9]
+ok: clock row has 4 digit positions [observed: [2, 2, 5, 9]]
+ok: clock matches device time [observed: (22, 59) vs (22, 59)]
+clock row glyphs: [2, 3, 0, 0]
+ok: clock row has 4 digit positions [observed: [2, 3, 0, 0]]
+ok: clock updated within 2 s of the minute change [observed: (23, 0) vs (23, 0)]

@@ -1,0 +1,5 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+ok: fixture: Drop pressed while no piece is active yet [observed: status=Running score=0 line=0 level=1 mute=false piece=[] bricks=0]
+busiest Default worker, CPU ticks in 3 s (300 = one fully used core): idle=0, after early Drop=281
+FAILED CHECK: early Drop does not leave a busy loop behind [observed: idle=0 busy=281]

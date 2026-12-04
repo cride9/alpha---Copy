@@ -1,0 +1,10 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+before: status=Paused score=0 line=0 level=1 mute=true piece=[(5, 17), (5, 18), (5, 19), (5, 20)] bricks=14
+ok: piece locked and animation finished [observed: status=Running score=112 line=1 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=6]
+ok: score=112 [observed: 112]
+ok: lines=1 [observed: 1]
+ok: level=1 [observed: 1]
+ok: (4,10) moved to (4,11) [observed: [(5, 21), (4, 11), (4, 22), (5, 18), (5, 19), (5, 20)]]
+ok: (4,22) stayed [observed: [(5, 21), (4, 11), (4, 22), (5, 18), (5, 19), (5, 20)]]

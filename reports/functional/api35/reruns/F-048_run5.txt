@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+waited 3113 ms for GameOver
+ok: GameOver reached within 20 s [observed: status=GameOver score=0 line=0 level=1 mute=true piece=[] bricks=0]
+ok: game inputs do not continue the finished game [observed: status=GameOver score=0 line=0 level=1 mute=true piece=[] bricks=0]

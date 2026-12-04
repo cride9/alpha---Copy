@@ -1,0 +1,4 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: fixture sync: automatic tick observed
+ok: piece counted exactly once (12 points, 4 locked cells) [observed: status=Running score=12 line=0 level=1 mute=true piece=[(5, 0), (5, -1), (5, -2), (6, -1)] bricks=4]

@@ -1,0 +1,5 @@
+RESULT: CHECKS_OK
+ok: activity launched
+ok: running again [observed: Running]
+ok: piece moved down [observed: status=Running score=24 line=3 level=1 mute=true piece=[(5, 10), (5, 11), (5, 12), (5, 13)] bricks=0]
+ok: score and lines kept [observed: status=Running score=24 line=3 level=1 mute=true piece=[(5, 10), (5, 11), (5, 12), (5, 13)] bricks=0]

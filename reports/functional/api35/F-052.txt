@@ -1,0 +1,4 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+game stopped ticking after 4 early Drop presses; cores=4
+FAILED CHECK: game keeps running after repeated early Drop presses

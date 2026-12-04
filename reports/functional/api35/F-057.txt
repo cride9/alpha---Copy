@@ -1,0 +1,4 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+lost updates: 199 of 200 (direct ViewModel dispatch, not a touch input)
+FAILED CHECK: both back-to-back actions are applied [observed: 199]

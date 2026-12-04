@@ -1,0 +1,6 @@
+RESULT: CHECKS_FAILED
+ok: activity launched
+ok: clean game: score 0, lines 0, level 1, no old blocks [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]
+FAILED CHECK: precondition: GameOver reached [observed: status=ScreenClearing score=500 line=25 level=2 mute=true piece=[] bricks=0]
+FAILED CHECK: new game running with a piece [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]
+FAILED CHECK: new piece falls into view [observed: status=Onboard score=0 line=0 level=1 mute=true piece=[] bricks=0]
